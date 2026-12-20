@@ -1,55 +1,134 @@
 {
  "version": 1,
- "generated": "2026-12-19T13:23:24.102Z",
+ "generated": "2026-12-20T09:39:49.163Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-19T13:17:51.352Z",
+  "lauf": "2026-12-20T09:34:08.094Z",
   "ki": "Claude",
-  "versucht": 40,
-  "kurzOk": 36,
-  "irrelevant": 0,
-  "nachgeholt": 0,
+  "versucht": 41,
+  "kurzOk": 37,
+  "irrelevant": 1,
+  "nachgeholt": 1,
   "gruende": {
-   "zu lang": 18,
-   "Gegenprüfung: nicht belegt": 151,
-   "Zahl nicht in der Quelle": 8,
-   "Gegenprüfung nicht möglich": 1,
+   "zu lang": 23,
+   "Gegenprüfung: nicht belegt": 154,
+   "Zahl nicht in der Quelle": 12,
    "nichts eindeutig belegt – nur Titel": 3,
    "Empfehlung, die nicht in der Quelle steht": 1
   },
   "beispiele": [
    {
-    "pmid": "42593716",
+    "pmid": "43004201",
     "nichtBelegt": [
-     "Die Studie prüfte, ob eine metabolische bariatrische Operation als Erstbehandlung bei neu diagnostiziertem, frühem Typ-2-Diabetes wirkt, eine Indikation, die bisher nicht direkt untersucht war.",
-     "In einer multizentrischen, offenen, randomisierten Studie wurden 30 Teilnehmer 1:1 einer laparoskopischen Schlauchmagenresektion plus konventioneller medikamentöser Therapie oder nur der konventionellen medikamentösen Therapie zugeteilt, mit 12 Monaten Nachbeobachtung.",
-     "Eine Diabetesremission (HbA1c ≤ 6,0 % ohne blutzuckersenkende Therapie) trat in 86,7 % der Operationsgruppe gegenüber 13,3 % der Gruppe mit konventioneller Therapie auf (P = 0,00014)."
+     "Es handelt sich um eine randomisiert-kontrollierte Studie mit 126 analysierten Patienten (Kontrollgruppe 44, TAP-Gruppe 42, QLB-2-Gruppe 40). (Zahl nicht in der Quelle: 126)",
+     "Verglichen werden der TAP-Block und der QLB-2-Block hinsichtlich postoperativer Schmerzen (VAS) und Morphinverbrauch nach laparoskopischer Schlauchmagenresektion.",
+     "Die Dauer des Blocks war in der QLB-2-Gruppe signifikant länger als in der TAP-Gruppe (p = 0,001)."
     ]
    },
    {
-    "pmid": "42545305",
+    "pmid": "43145219",
     "nichtBelegt": [
-     "Die Publikation gibt Praxisempfehlungen zur Überwachung (Surveillance) von metaplastischen und präkanzerösen Veränderungen des Ösophagus und Kolorektums bei älteren Erwachsenen.",
-     "Es handelt sich um eine Expertenübersicht ohne systematische Literaturrecherche, deren Empfehlungen aus der Literaturübersicht und Expertenmeinung stammen; eine Fallzahl wird im Abstract nicht genannt.",
-     "Die Autoren formulieren neun Best-Practice-Empfehlungen, unter anderem zur individualisierten Entscheidung über Fortführung von Kolorektalkrebs-Screening und Polypenüberwachung ab 75 Jahren sowie zur Beendigung der Barrett-Überwachung bei Unverträglichkeit einer Therapie des Adenokarzinoms."
+     "Es wurde untersucht, ob die Lymphadenektomie der para-aortischen Lymphknoten (PALND) bei kolorektalem Karzinom mit para-aortischen Lymphknotenmetastasen das Überleben verbessert, verglichen mit nicht-chirurgischer Behandlung.",
+     "Die Ein-Jahres-...",
+     "Trotz der inhärenten Limitationen retrospektiver Daten unterstützen die Befunde, die chirurgische Resektion als eine praktikable Behandlungsoption bei geeigneten Patienten in Betracht zu ziehen."
     ]
    },
    {
-    "pmid": "42703166",
+    "pmid": "43112297",
     "nichtBelegt": [
-     "Die neoadjuvante Radiochemotherapie gefolgt von totaler mesorektaler Exzision ist bei lokal fortgeschrittenem Rektumkarzinom Standard, das Ansprechen variiert jedoch und die bisherigen Marker sind unzureichend.",
-     "ARMC2 wurde als prädiktiver Biomarker identifiziert, der bei pathologischer Komplettremission hochreguliert ist.",
-     "Die Responder-Gruppe zeigte eine Anreicherung von NK-Zellen und CD4+-Lymphozyten, während immunologische Vorläuferzellen mit einem ungünstigen Verlauf assoziiert waren."
+     "Die Studie untersuchte, ob die hyperthermische intraperitoneale Chemotherapie (HIPEC) zusammen mit zytoreduktiver Chirurgie und systemischer Therapie bei Patienten mit kolorektalem Karzinom und peritonealen Metastasen die Prognose verbessert.",
+     "Die Hinzunahme von HIPEC verbesserte das Gesamtüberleben signifikant (HR = 0,60; 95%-KI: 0,51 bis 0,70; p < 0,001), was einer Mortalitätsreduktion von 40% entspricht.",
+     "Das progressionsfreie Überleben war ebenfalls signifikant verbessert (HR = 0,51; 95%-KI: 0,30 bis 0,87; p = 0,013)."
     ]
    }
   ],
-  "zweiterVersuch": 31,
-  "nurFazit": 21
+  "zweiterVersuch": 35,
+  "nurFazit": 23
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43152909",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Gastrointest Cancer",
+   "datum": "2026-12",
+   "bereich": [
+    "oeso"
+   ],
+   "titel": "Immuncheckpoint-Inhibitoren der ersten Linie (PD-1/PD-L1) plus Chemotherapie bei fortgeschrittenem HER2-negativem Adenokarzinom des Magens und des gastroösophagealen Übergangs: Systematische Übersichtsarbeit und Metaanalyse von randomisierten Phase-III-Studien",
+   "quelle": "Asghar et al., J Gastrointest Cancer 2026 · PMID 43152909",
+   "kurz": "Fazit der Autoren: Auf Grundlage ausschließlich randomisierter Phase-III-Studien verbesserte zusätzlich zur Erstlinien-Chemotherapie gegebene PD-1/PD-L1-Inhibition das Gesamt- und das progressionsfreie Überleben und erhöhte die objektive Ansprechrate bei fortgeschrittenem HER2-negativem Magen- und gastroösophagealem Übergangskarzinom; die gesammelte Information überschritt die erforderliche Informationsmenge in der approximativen sequenziellen Studienanalyse. Eine Hämatotoxizität war nicht signifikant erhöht, doch schließen die weiten Intervalle einen moderaten Anstieg der Anämie nicht aus. Schwere Kolitiden und Pneumonitiden traten häufiger auf und erfordern Aufmerksamkeit, wobei die Pneumonitis-Schätzung nur auf zwei Studien und 17 Ereignissen beruht und vorsichtig zu interpretieren ist. Das Ergebnis zur Krankheitskontrollrate ist nicht eindeutig, der PD-L1-Gradient ist hypothesengenerierend und beruht auf wenigen Studien pro Cut-off; für PD-L1-negative Erkrankung (CPS < 1), für einzelne Wirkstoffe und für die Switch-Erhaltungsimmuntherapie lassen sich keine Schlussfolgerungen ziehen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43152909/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "First-Line PD-1/PD-L1 Inhibitors Plus Chemotherapy for​ Advanced HER2-Negative Gastric and Gastroesophageal Junction Adenocarcinoma: A Systematic Review and Meta-Analysis of Phase III Randomized Trials​.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43150484",
+   "typ": "studie",
+   "status": "Meta-Analyse · Medicine (Baltimore)",
+   "datum": "2026-12",
+   "bereich": [
+    "oeso"
+   ],
+   "titel": "Klinische Faktoren im Zusammenhang mit dem Behandlungserfolg nach G-POEM bei refraktärer Gastroparese: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Kim et al., Medicine (Baltimore) 2026 · PMID 43150484",
+   "kurz": "Fazit der Autoren: Alter, Geschlecht, Body-Mass-Index und Krankheitsdauer hingen nicht signifikant mit dem klinischen Erfolg nach G-POEM zusammen. Diabetische Gastroparese war mit höherem langfristigem Erfolg verbunden als idiopathische oder postchirurgische Gastroparese, wobei dieser Befund nur auf vier Studien und unadjustierten Daten beruht. Diese Zusammenhänge sollten nicht als Beleg für eine unabhängige Vorhersage gewertet werden, und die Heterogenität in den Erfolgsdefinitionen schränkt die klinische Anwendbarkeit ein.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43150484/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Clinical factors associated with treatment success after G-POEM in refractory gastroparesis: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43133063",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Robot Surg",
+   "datum": "2026-12",
+   "bereich": [
+    "kolo",
+    "mic",
+    "prokto"
+   ],
+   "titel": "Schließmuskelerhalt nach robotergestützter versus laparoskopischer Resektion bei tiefem Rektumkarzinom: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Zhu et al., J Robot Surg 2026 · PMID 43133063",
+   "kurz": "Es wird untersucht, ob die robotergestützte Chirurgie die Wahrscheinlichkeit für den Schließmuskelerhalt bei der Operation tiefer Rektumkarzinome gegenüber der konventionellen Laparoskopie erhöht. Die Metaanalyse umfasst sechs Kohorten mit insgesamt 1.674 Patienten (844 robotisch, 830 laparoskopisch). Ein Schließmuskelerhalt trat nach robotischer Resektion häufiger auf (OR 2,06; 95%-KI 1,25-3,40; P = 0,0045; I² = 57,4%). In den zwei randomisierten Studien waren die Raten zwischen beiden Verfahren nahezu identisch (OR 1,03; 95%-KI 0,65-1,63). In retrospektiven und propensity-gematchten Kohorten zeigte sich dagegen ein Vorteil für die Robotik (OR 2,56; 95%-KI 1,76-3,71).",
+   "praxis": "Die robotische Resektion war in den Beobachtungs- und Daten aus Ostasien mit höheren Raten an Schließmuskelerhalt verbunden, randomisierte Daten haben diesen Vorteil jedoch nicht bestätigt. Größere Studien mit dem Schließmuskelerhalt als primärem Endpunkt sind erforderlich.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43133063/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Sphincter preservation after robotic-assisted versus laparoscopic resection for low rectal cancer: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43126604",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Zhonghua Wei Chang Wai Ke Za Zhi",
+   "datum": "2026-12",
+   "bereich": [
+    "kolo",
+    "prokto",
+    "periop"
+   ],
+   "titel": "Leitlinien zur chirurgischen Behandlung des tief sitzenden Rektumkarzinoms (Ausgabe 2026)",
+   "quelle": "Expert Working Group of Transanal Endoscopic Surgery et al., Zhonghua Wei Chang Wai Ke Za Zhi 2026 · PMID 43126604",
+   "kurz": "Die Leitlinie befasst sich mit der chirurgischen Behandlung des tief sitzenden Rektumkarzinoms, bei dem der Ausgleich zwischen onkologischer Radikalität und Erhalt von Organ und Funktion schwierig ist. Sie behandelt 27 zentrale klinische Fragen, darunter Definition und Diagnostik, Risikostratifizierung, Therapieentscheidung, Beurteilung des Ansprechens, nicht-operative Behandlung, Operation, Schutzstoma sowie Prävention und Behandlung der Anastomoseninsuffizienz. Die Leitlinie gibt Empfehlungen zu den genannten 27 klinischen Fragen. Die Empfehlungen basieren auf den Prinzipien der evidenzbasierten Medizin.",
+   "praxis": "Ziel ist es, die chirurgische Behandlung des tief sitzenden Rektumkarzinoms zu standardisieren und eine evidenzbasierte Grundlage für klinische Entscheidungen zu bieten.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126604/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "[Guidelines for the surgical management of low rectal cancer (2026 edition)].",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
   {
    "id": "pm43194893",
    "typ": "studie",
@@ -116,16 +195,18 @@
    "status": "Meta-Analyse · Turk Psikiyatri Derg",
    "datum": "2026-12",
    "bereich": [
-    "oeso",
     "adipo"
    ],
-   "titel": "Comparative Meta-Analysis of the Effects of Roux-en-Y Gastric Bypass and Sleeve Gastrectomy on Depressive Symptoms.",
+   "titel": "Vergleichende Meta-Analyse der Wirkung von Roux-en-Y-Magenbypass und Schlauchmagenresektion auf depressive Symptome",
    "quelle": "Erdoğan et al., Turk Psikiyatri Derg 2026 · PMID 43170460",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Studie vergleicht die Veränderung depressiver Symptome nach Roux-en-Y-Magenbypass (RYGB) und Schlauchmagenresektion (SG). Es handelt sich um eine systematische Übersichtsarbeit mit Meta-Analyse, in die neun prospektive Studien mit 2.434 Personen eingeschlossen wurden. Zwischen RYGB und SG gab es keinen statistisch signifikanten Unterschied in der Veränderung depressiver Symptome (Hedges' g = 0,006; p = 0,941), der Effekt war vernachlässigbar. Äquivalenztests stützten eine praktische Gleichwertigkeit der beiden Verfahren.",
+   "praxis": "RYGB und SG bewirken laut Meta-Analyse ähnliche Verbesserungen depressiver Symptome, wobei RYGB mit einem größeren Gewichtsverlust verbunden ist. Die Wahl des Verfahrens sollte sich an metabolischen und klinischen Zielen orientieren und nicht an der Erwartung eines überlegenen Effekts auf die Depression. Nach beiden Eingriffen sollte eine psychiatrische Nachsorge erfolgen.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43170460/",
-   "ki": false,
-   "quelleTyp": "pubmed"
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative Meta-Analysis of the Effects of Roux-en-Y Gastric Bypass and Sleeve Gastrectomy on Depressive Symptoms.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm43152927",
@@ -290,6 +371,458 @@
    "kurzTyp": "fazit"
   },
   {
+   "id": "pm43116817",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Med Internet Res",
+   "datum": "2026-11",
+   "bereich": [
+    "oeso"
+   ],
+   "titel": "Diagnostische Güte von Deep-Learning-Algorithmen für Magenkrebs: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Kim et al., J Med Internet Res 2026 · PMID 43116817",
+   "kurz": "Die Studie untersucht, wie gut Deep-Learning-Modelle Magenkrebs anhand endoskopischer Bilder erkennen. Dazu wurden fünf Datenbanken systematisch durchsucht und die Ergebnisse metaanalytisch zusammengefasst. In der systematischen Übersicht wurden 50 Studien eingeschlossen, 19 davon flossen in die quantitative Metaanalyse ein. Die gepoolte Sensitivität lag bei 0,958 (95%-KI 0,927-0,977), die gepoolte Spezifität bei 0,959 (95%-KI 0,922-0,979). Die Fläche unter der HSROC-Kurve betrug 0,983.",
+   "praxis": "Die Autoren schreiben, dass die KI-Modelle bei der Diagnose von Magenkrebs anhand endoskopischer Bilder eine hohe Genauigkeit zeigten. KI kann helfen, Läsionsübersehen und Unterschiede zwischen Untersuchern zu verringern, sollte aber die Beurteilung durch den Endoskopiker nur unterstützen und nicht ersetzen. Da die einbezogenen Studien retrospektiv waren, halten die Autoren weitere Validierungen in großen prospektiven Studien vor einer klinischen Anwendung für nötig.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43116817/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Diagnostic Performance of Deep Learning Algorithms for Gastric Cancer: Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43101138",
+   "typ": "studie",
+   "status": "Meta-Analyse · Front Immunol",
+   "datum": "2026-11",
+   "bereich": [
+    "oeso"
+   ],
+   "titel": "Wirksamkeit und Sicherheit von Immuncheckpoint-Inhibitor-basierten Therapieschemata bei fortgeschrittenem Adenokarzinom des Magens und des gastroösophagealen Übergangs: Bayes'sche Netzwerk-Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "Duan et al., Front Immunol 2026 · PMID 43101138",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass Immuncheckpoint-Inhibitor-haltige Schemata Gesamtüberleben, progressionsfreies Überleben und Ansprechrate gegenüber alleiniger Chemotherapie signifikant verbessern, mit größerem Nutzen bei höherem PD-L1-CPS. Der moderate, aber signifikante Anstieg schwerer unerwünschter Ereignisse sollte gegen den Überlebensvorteil abgewogen werden. Die aus indirekter Evidenz abgeleiteten Behandlungsrankings sind mit erheblicher Unsicherheit behaftet und nicht als eindeutige Überlegenheit zu interpretieren; eine Bestätigung in prospektiven direkten Vergleichsstudien ist erforderlich.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43101138/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy and safety of immune checkpoint inhibitor-based regimens for advanced gastric/gastroesophageal junction adenocarcinoma: a Bayesian network meta-analysis of randomized controlled trials.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43097663",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Med Internet Res",
+   "datum": "2026-11",
+   "bereich": [
+    "oeso"
+   ],
+   "titel": "Diagnostische Leistung bildgebungsbasierter KI im Vergleich zu Radiologen bei präoperativen Lymphknotenmetastasen beim Ösophaguskarzinom: systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Tan et al., J Med Internet Res 2026 · PMID 43097663",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass bildgebungsbasierte KI vielversprechende diagnostische Leistungen zeigt und als Entscheidungshilfe unterstützend eingesetzt werden kann. Sie betonen jedoch, dass die Ergebnisse aufgrund überwiegend retrospektiver, heterogener Kohorten und sehr geringer Evidenzsicherheit keine Aussage über eine klinische Überlegenheit der KI erlauben. Prospektive, multizentrische externe Validierungen sowie vorab festgelegte Mensch-KI-Vergleiche seien erforderlich, die KI solle Radiologen nicht ersetzen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43097663/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Diagnostic Performance of Imaging-Based AI vs Radiologists for Preoperative Lymph Node Metastasis in Esophageal Cancer: Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43082199",
+   "typ": "studie",
+   "status": "RCT · Sci Rep",
+   "datum": "2026-11",
+   "bereich": [
+    "adipo"
+   ],
+   "titel": "Auswirkungen von Risedronat auf die volumetrische Knochenmineraldichte und CT-gestützte Zusammenhänge zwischen Muskulatur und Knochen nach Schlauchmagenresektion: eine randomisierte kontrollierte Pilotstudie.",
+   "quelle": "Greene et al., Sci Rep 2026 · PMID 43082199",
+   "kurz": "Fazit der Autoren: Die Pilotstudie fand keinen signifikanten Behandlungseffekt von Risedronat auf die vBMD bei Sleeve-Gastrektomie-Patienten. Explorative Befunde zu Muskelmaßen rechtfertigen nach Ansicht der Autoren weitere Untersuchungen in einer größeren Studie.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43082199/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of risedronate on volumetric bone mineral density and CT-derived muscle-bone associations after sleeve gastrectomy: a pilot randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43070676",
+   "typ": "studie",
+   "status": "Meta-Analyse · Minerva Surg",
+   "datum": "2026-11",
+   "bereich": [
+    "oeso",
+    "periop"
+   ],
+   "titel": "Kombinierte Ösophagektomie und Bypass-Operation der Koronararterien ohne Herz-Lungen-Maschine: eine systematische Übersichtsarbeit und Metaanalyse auf Patientenebene",
+   "quelle": "Mylonas et al., Minerva Surg 2026 · PMID 43070676",
+   "kurz": "Untersucht wurden die perioperativen und langfristigen Ergebnisse der kombinierten Ösophagektomie mit gleichzeitiger Bypass-Operation der Koronararterien ohne Herz-Lungen-Maschine (OPES) bei Patienten mit gleichzeitigem Speiseröhrenkrebs und koronarer Herzkrankheit. Die Auswertung basiert auf Einzelpatientendaten; eine Fallzahl von 66 Patienten wird im Abstract genannt. Bei den Patienten lag der Tumor in 69,7 % der Fälle in der Speiseröhre (95 %-KI: 57,1-80,4 %) und in 30,3 % am ösophagogastralen Übergang (19,6-42,8 %). Im Abstract werden keine intraoperativen Todesfälle berichtet; die gepoolte 30-Tage-Mortalität betrug 0,3 % (95 %-KI: 0,0-4,9 %), die postoperative Komplikationsrate insgesamt 33,5 % (95 %-KI: 15,5-53,9 %). Das gepoolte Gesamtüberleben lag nach einem, drei und fünf Jahren bei 95,1 %, 74,3 % bzw. 37,7 %; das krankheitsfreie Überleben bei 92,4 %, 54,8 % bzw. 38,9 %.",
+   "praxis": "Die Autoren schließen, dass OPES bei ausgewählten Patienten ein sicheres und wirksames Verfahren zur gleichzeitigen Behandlung von Speiseröhrenkrebs und kritischer koronarer Herzkrankheit zu sein scheint.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43070676/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Combined off-pump coronary artery bypass grafting and esophagectomy: a systematic review and patient-level meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43056003",
+   "typ": "studie",
+   "status": "RCT · Support Care Cancer",
+   "datum": "2026-11",
+   "bereich": [
+    "oeso",
+    "mic",
+    "periop"
+   ],
+   "titel": "Ultrakurzfristige stationäre multimodale Prähabilitation bei älteren Patienten mit laparoskopischer Gastrektomie wegen Magenkarzinom: eine randomisierte kontrollierte Studie",
+   "quelle": "Zheng et al., Support Care Cancer 2026 · PMID 43056003",
+   "kurz": "Fazit der Autoren: Ein multimodales stationäres Prähabilitationsprogramm von 6-8 Tagen erschien durchführbar und war mit einer besseren funktionellen Kapazität und, in explorativen Analysen, mit weniger postoperativen Komplikationen bei älteren Patienten nach laparoskopischer Gastrektomie wegen Magenkarzinom verbunden. Die Autoren weisen darauf hin, dass die Erfassung der Erholungsmeilensteine nicht verblindet war, die Gesamtklinikdauer unverändert blieb und keine ökonomische Bewertung durchgeführt wurde. Größere multizentrische Studien seien nötig, um diese Befunde zu bestätigen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43056003/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Ultra-short-term in-hospital multimodal prehabilitation in older patients undergoing laparoscopic gastrectomy for gastric cancer: a randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43046502",
+   "typ": "studie",
+   "status": "Meta-Analyse · Biomark Med",
+   "datum": "2026-11",
+   "bereich": [
+    "oeso"
+   ],
+   "titel": "CLDN18.2 und PD-L1 bei Adenokarzinomen des Magens und des gastroösophagealen Übergangs: gleichzeitige Positivität und Assoziation",
+   "quelle": "Long et al., Biomark Med 2026 · PMID 43046502",
+   "kurz": "Die Meta-Analyse schätzt, wie häufig Claudin-18-Isoform-2 (CLDN18.2) und PD-L1 gleichzeitig positiv sind und ob beide Biomarker querschnittlich zusammenhängen, bei Adenokarzinomen des Magens und des gastroösophagealen Übergangs. Ausgewertet wurden Studien aus PubMed, Embase, Web of Science, SinoMed und Google Scholar. Bei PD-L1 CPS ≥1, ≥5 und ≥10 lag die gepoolte gleichzeitige Positivität bei 23,5 % (95 %-KI 17,3-31,0 %), 15,4 % (10,6-21,9 %) bzw. 12,5 % (8,1-18,7 %). Die Odds Ratios betrugen 1,03, 1,10 und 1,15; alle 95 %-Konfidenzintervalle schlossen 1 ein.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43046502/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "CLDN18.2 and PD-L1 in gastric and gastroesophageal junction adenocarcinoma: concurrent positivity and association.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43043609",
+   "typ": "studie",
+   "status": "RCT · Can J Anaesth",
+   "datum": "2026-11",
+   "bereich": [
+    "periop",
+    "mic"
+   ],
+   "titel": "Auswirkungen einer Senkung der inspiratorischen Sauerstofffraktion während des Anästhesieausleitungsprozesses auf den unmittelbaren postoperativen Verlust der Lungenbelüftung, beurteilt mittels Sonographie: eine multizentrische randomisierte kontrollierte Studie.",
+   "quelle": "Chung et al., Can J Anaesth 2026 · PMID 43043609",
+   "kurz": "Fazit der Autoren: Die Senkung der FIO2 von 0,8 auf 0,5 allein während der Ausleitung der Anästhesie reduzierte den unmittelbaren postoperativen LUS-Score nach laparoskopischer Gastrektomie nicht. Eine routinemäßige Senkung der FIO2 unter 0,8 während der Ausleitung allein zum Erhalt der postoperativen Lungenbelüftung könnte in einer relativ risikoarmen Patientenpopulation nur begrenzten klinischen Nutzen haben.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43043609/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of lowering inspired oxygen fraction during anesthesia emergence on immediate postoperative loss of lung aeration assessed by ultrasonography: a multicentre randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43037891",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Gastrointest Cancer",
+   "datum": "2026-11",
+   "bereich": [
+    "oeso"
+   ],
+   "titel": "Histologische Veränderungen der nicht-neoplastischen Hintergrundschleimhaut beim diffusen Magenkarzinom: systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Ahmed et al., J Gastrointest Cancer 2026 · PMID 43037891",
+   "kurz": "Das diffuse Magenkarzinom hat keine validierte Vorläuferkaskade wie das intestinale Magenkarzinom, was präkursorbasierte Überwachung erschwert. Ziel war es, histologische Auffälligkeiten in der nicht-neoplastischen Hintergrundschleimhaut von Resektionspräparaten des diffusen Magenkarzinoms zu charakterisieren. Gepoolte Prävalenzen beim diffusen Magenkarzinom: Helicobacter pylori 56,8 % (95 %-KI 39,3-72,8 %), chronische Gastritis 52,9 % (32,2-72,6 %), glanduläre Atrophie 30,8 % (15,3-52,4 %) und intestinale Metaplasie 37,5 % (24,4-52,7 %). Die Odds Ratios im Vergleich zum intestinalen Magenkarzinom lagen für H. pylori bei 0,48, für chronische Gastritis bei 0,77, für Atrophie bei 0,35 und für intestinale Metaplasie bei 0,24.",
+   "praxis": "Histologisch auffällige Hintergrundschleimhaut ist bei Resektionspräparaten des diffusen Magenkarzinoms häufig. Diese Querschnittsbefunde können jedoch weder eine zeitliche Abfolge noch eine Kausalität belegen. Prospektive Studien sollten mögliche Vorläuferläsionen von Markern eines erhöhten Feldrisikos unterscheiden und deren Potenzial für eine DGC-spezifische Risikoanreicherung und frühere Erkennung prüfen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43037891/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Background Gastric Mucosal Pathology in Diffuse-Type Gastric Cancer: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43024326",
+   "typ": "studie",
+   "status": "RCT · Medicine (Baltimore)",
+   "datum": "2026-11",
+   "bereich": [
+    "oeso"
+   ],
+   "titel": "Wirksamkeit und Sicherheit von Fexuprazan im Vergleich zu Esomeprazol zur Heilung endoskopisch-submukös-dissektionsbedingter künstlicher Magenulzera: Eine multizentrische, randomisierte, offene Studie mit aktiver Kontrolle.",
+   "quelle": "Seo et al., Medicine (Baltimore) 2026 · PMID 43024326",
+   "kurz": "Fazit der Autoren: Fexuprazan 40 mg einmal täglich zeigte keinen statistisch signifikanten Unterschied zu Esomeprazol 40 mg bei der Heilung ESD-bedingter künstlicher Magenulzera, bei günstigem Sicherheitsprofil. Die Autoren sehen Fexuprazan als sinnvollen Kandidaten für weitere Untersuchungen als mögliche Alternative zu Protonenpumpenhemmern bei der Ulkusheilung nach ESD.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43024326/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy and safety of fexuprazan versus esomeprazole for healing of endoscopic submucosal dissection-induced artificial gastric ulcers: A multicenter, randomized, open-label, active-controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43024019",
+   "typ": "studie",
+   "status": "RCT · J Cancer Res Clin Oncol",
+   "datum": "2026-11",
+   "bereich": [
+    "oeso",
+    "adipo"
+   ],
+   "titel": "Zusammenhang von Geschlecht und Alter mit den Ergebnissen der Erhaltungstherapie bei Patienten mit fortgeschrittenem ösophagogastralem Adenokarzinom: eine explorative Analyse der randomisierten AIO-YMO-0111-MATEO-Studie",
+   "quelle": "Stocker et al., J Cancer Res Clin Oncol 2026 · PMID 43024019",
+   "kurz": "Fazit der Autoren: Die Lage des Primärtumors unterschied sich nach Geschlecht. Es zeigte sich ein Trend zu einem besseren Ergebnis bei weiblichen Patienten, während das Alter keinen signifikanten Einfluss auf das Ergebnis hatte.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43024019/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association of sex and age on outcomes of maintenance treatment in pati​ents with advanced esophagogastric adenocarcinoma: an exploratory analysis of the randomized AIO-YMO-0111-MATEO trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43019878",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clin Nutr",
+   "datum": "2026-11",
+   "bereich": [
+    "oeso",
+    "periop"
+   ],
+   "titel": "Die Wirkung einer Probiotika-Supplementierung bei Patienten mit Magenkarzinom: Systematischer Review und Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "Sun et al., Clin Nutr 2026 · PMID 43019878",
+   "kurz": "Fazit der Autoren: Probiotika-Supplementierung kann mit positiven Veränderungen bei einigen kurzfristigen klinischen Ergebnissen und Laborersatzmarkern bei Magenkarzinom-Patienten einhergehen. Alle Studien wurden jedoch in China durchgeführt, die meisten waren von schlechter Qualität und die Sicherheit der GRADE-Evidenz war meist niedrig oder sehr niedrig. Die Befunde sind daher mit Vorsicht zu interpretieren. Zukünftige Forschung benötigt hochwertige, multizentrische RCTs mit rigorosem Design und standardisierten Interventionsprotokollen, um den klinischen Nutzen von Probiotika bei Magenkarzinom zu bestätigen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43019878/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The effects of probiotic supplementation for gastric cancer patients: A systematic review and meta-analysis of randomized controlled trials.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43018015",
+   "typ": "studie",
+   "status": "RCT · Acta Cir Bras",
+   "datum": "2026-11",
+   "bereich": [
+    "adipo",
+    "periop",
+    "mic"
+   ],
+   "titel": "Ropivacain beim oblique subkostalen Transversus-abdominis-Plane-Block für die laparoskopische Sleeve-Gastrektomie: eine randomisierte, doppelblinde klinische Studie.",
+   "quelle": "Pinto et al., Acta Cir Bras 2026 · PMID 43018015",
+   "kurz": "Fazit der Autoren: Der OSTAP-Block mit 0,2 % Ropivacain war nicht mit konsistenten Unterschieden bei den analgetischen, Erholungs- oder entzündlichen Ergebnissen verbunden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43018015/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Ropivacaine in oblique subcostal transversus abdominis plane block for laparoscopic sleeve gastrectomy: a randomized, double-blind clinical trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43013774",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Med Internet Res",
+   "datum": "2026-11",
+   "bereich": [
+    "oeso"
+   ],
+   "titel": "Bildgebungsbasierte KI zur Vorhersage eines pathologischen vollständigen Ansprechens bei Ösophaguskarzinom nach neoadjuvanter Therapie: systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Li et al., J Med Internet Res 2026 · PMID 43013774",
+   "kurz": "Fazit der Autoren: Bildgebungsbasierte KI kann die Ansprechbeurteilung unterstützen, doch die breiten Prädiktionsintervalle, das Verzerrungsrisiko und die sehr niedrige Evidenzsicherheit schließen eine routinemäßige klinische Anwendung ohne prospektive, geografisch diverse Validierung aus. Bis solche Daten vorliegen, sollten die Modelle als investigative Ergänzungen zur Ansprechbeurteilung gelten und nicht allein über Organerhalt oder den Verzicht auf eine Operation nach neoadjuvanter Behandlung entscheiden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43013774/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Imaging-Based AI for Predicting Pathological Complete Response in Esophageal Cancer After Neoadjuvant Therapy: Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42998776",
+   "typ": "studie",
+   "status": "Meta-Analyse · Crit Rev Oncol Hematol",
+   "datum": "2026-11",
+   "bereich": [
+    "oeso"
+   ],
+   "titel": "Vergleichende Wirksamkeit und Sicherheit von Erstlinientherapien beim fortgeschrittenen HER2-negativen Adenokarzinom des Magens oder des gastroösophagealen Übergangs: Systematische Übersichtsarbeit und Netzwerk-Metaanalyse.",
+   "quelle": "Yang et al., Crit Rev Oncol Hematol 2026 · PMID 42998776",
+   "kurz": "Fazit der Autoren: Innerhalb der in diesem Netzwerk repräsentierten Studienpopulationen ist die Anti-PD-1-Therapie plus Doublet-Chemotherapie die am besten belegte Erstlinien-Chemoimmuntherapie. Die Analyse kann keine CPS-spezifischen Effekte bestimmen, und die günstigen Ergebnisse der Zelltherapie erfordern laut Autoren eine Bestätigung.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42998776/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative efficacy and safety of first-line therapies for advanced HER2-negative gastric or gastroesophageal junction adenocarcinoma: A systematic review and network meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42982936",
+   "typ": "studie",
+   "status": "RCT · Support Care Cancer",
+   "datum": "2026-11",
+   "bereich": [
+    "oeso"
+   ],
+   "titel": "Krafttraining und Proteinsupplementation bei Patienten mit nicht heilbarem gastroösophagealem Karzinom: eine randomisierte Machbarkeitsstudie",
+   "quelle": "Krabek et al., Support Care Cancer 2026 · PMID 42982936",
+   "kurz": "Fazit der Autoren: Die Kombination aus Krafttraining und Proteinsupplementation war während der Erstlinien-Chemotherapie bei Patienten mit nicht heilbarem gastroösophagealem Karzinom nicht machbar, aufgrund niedriger Rekrutierung und niedriger Adhärenz bei der Proteinsupplementation.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42982936/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Resistance training and protein supplementation in patients with incurable gastroesophageal cancer: a randomized feasibility trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43112297",
+   "typ": "studie",
+   "status": "Meta-Analyse · Oncology",
+   "datum": "2026-11",
+   "bereich": [
+    "kolo",
+    "hpb"
+   ],
+   "titel": "Hyperthermische intraperitoneale Chemotherapie in Kombination mit zytoreduktiver Chirurgie und systemischer Therapie verbessert die Prognose bei kolorektalem Karzinom mit peritonealen Metastasen: Eine aktualisierte Meta-Analyse",
+   "quelle": "Hu et al., Oncology 2026 · PMID 43112297",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112297/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Hyperthermic Intraperitoneal Chemotherapy Combined with Cytoreductive Surgery and Systemic Therapy Improves Prognosis in Colorectal Cancer with Peritoneal Metastases: An Updated Meta-Analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43111256",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Sex Med",
+   "datum": "2026-11",
+   "bereich": [
+    "prokto",
+    "kolo",
+    "mic"
+   ],
+   "titel": "Einfluss des chirurgischen Zugangs auf die postoperative Sexualfunktion bei Patienten mit Rektumkarzinom: eine paarweise, PRISMA-konforme systematische Übersichtsarbeit und Meta-Analyse",
+   "quelle": "Farooqi et al., J Sex Med 2026 · PMID 43111256",
+   "kurz": "Fazit der Autoren: Verglichen mit anderen Zugängen scheint die robotische Chirurgie mit einer besseren postoperativen Sexualfunktion nach Rektumkarzinom-Operationen verbunden zu sein. Der Nutzen ist bei Frauen konsistenter belegt, die Befunde bei Männern waren in der Meta-Analyse weniger einheitlich.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111256/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Impact of surgical approach on postoperative sexual function in patients with rectal cancer: a pairwise PRISMA-accordant systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43109385",
+   "typ": "studie",
+   "status": "RCT · J Med Internet Res",
+   "datum": "2026-11",
+   "bereich": [
+    "prokto",
+    "kolo"
+   ],
+   "titel": "Wirksamkeit einer WeChat-basierten Selbstmitgefühl-Intervention für Patienten nach schließmuskelerhaltender Operation bei Rektumkarzinom: randomisierte kontrollierte Studie",
+   "quelle": "Wu et al., J Med Internet Res 2026 · PMID 43109385",
+   "kurz": "Fazit der Autoren: Während der häuslichen Erholung nach SPS bei Rektumkarzinom zeigte die Interventionsgruppe eine stärkere Verbesserung des Selbstmitgefühls und eine stärkere Verringerung von krebsbezogener Einsamkeit, Angst und depressiven Symptomen als die Kontrollgruppe; diese Gruppenunterschiede zeigten sich zu T2 und T3. Weitere multizentrische Studien mit längerer Nachbeobachtung sind erforderlich.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43109385/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effectiveness of a WeChat-Based Self-Compassion Intervention for Patients After Sphincter-Preserving Surgery for Rectal Cancer: Randomized Controlled Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43108516",
+   "typ": "studie",
+   "status": "Meta-Analyse · JMIR Mhealth Uhealth",
+   "datum": "2026-11",
+   "bereich": [
+    "kolo"
+   ],
+   "titel": "Anwendung intelligenter digitaler Überwachung zur Ernährung bei Darmkrebs: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Cao et al., JMIR Mhealth Uhealth 2026 · PMID 43108516",
+   "kurz": "Fazit der Autoren: Die durch intelligente digitale Überwachung unterstützte Ernährungsbehandlung kann den Ernährungsstatus verbessern, die Effekte auf die Energieaufnahme und andere Endpunkte bleiben jedoch unsicher. Die Überwachung soll die professionelle Ernährungsbeurteilung und individualisierte Betreuung ergänzen, nicht ersetzen. Wenige Studien, Verzerrungsrisiken, Heterogenität und die geografische Konzentration (überwiegend China) schränken die Schlussfolgerungen ein; größere multizentrische RCTs mit standardisierten Endpunkten sind nötig.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43108516/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Application of Intelligent Digital Monitoring for Colorectal Cancer Nutrition: Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43108259",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Robot Surg",
+   "datum": "2026-11",
+   "bereich": [
+    "kolo",
+    "prokto",
+    "mic",
+    "periop"
+   ],
+   "titel": "Robotische versus laparoskopische Klammernahttechnik zur Rektumtransektion in der Rektumkarzinomchirurgie: systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Magalhães et al., J Robot Surg 2026 · PMID 43108259",
+   "kurz": "Fazit der Autoren: Ob robotische Klammernahtgeräte die Anastomoseninsuffizienz senken, bleibt unsicher; dafür sind ausreichend große, zeitgleiche Vergleichsstudien erforderlich. Die absolute Schätzung der Insuffizienzrate war empfindlich gegenüber dem Ausschluss einer der beiden größten Kohorten.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43108259/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Robotic versus laparoscopic stapling for rectal transection in rectal cancer surgery: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43097386",
+   "typ": "studie",
+   "status": "Meta-Analyse · BJS Open",
+   "datum": "2026-11",
+   "bereich": [
+    "kolo",
+    "periop"
+   ],
+   "titel": "Neoadjuvante Immuntherapie plus Radiochemotherapie versus alleinige Radiochemotherapie bei lokal fortgeschrittenem Rektumkarzinom: Metaanalyse",
+   "quelle": "Lei et al., BJS Open 2026 · PMID 43097386",
+   "kurz": "Es wird untersucht, ob die Ergänzung einer Immuntherapie zur neoadjuvanten Radiochemotherapie beim lokal fortgeschrittenen Rektumkarzinom den Nutzen erhöht und die Sicherheit der Operation beeinflusst. Die Metaanalyse umfasst sieben randomisierte kontrollierte Studien mit 1117 Patienten. Die Immuntherapie steigerte die pathologische Vollremission (31,9 % versus 19,3 %) und das Hauptansprechen (55,1 % versus 40,3 %). Gleichzeitig traten schwere unerwünschte Ereignissen häufiger auf (30,1 % versus 26,8 %), ebenso postoperative Komplikationen insgesamt (32,8 % versus 25,6 %). Der Vorteil bei der pathologischen Vollremission war in Untergruppen mit Kurzzeit-Strahlentherapie und Konsolidierungsimmuntherapie am deutlichsten.",
+   "praxis": "Die Immuntherapie verbessert das pathologische Ansprechen deutlich, erhöht aber hochgradige Toxizität und operative Morbidität. Vor einer breiten Anwendung sind eine strenge Patientenauswahl und eine Optimierung des Behandlungsschemas erforderlich.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43097386/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Neoadjuvant immunotherapy plus chemoradiotherapy versus chemoradiotherapy alone for locally advanced rectal cancer: meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43091981",
+   "typ": "studie",
+   "status": "RCT · Int J Mol Sci",
+   "datum": "2026-11",
+   "bereich": [
+    "periop",
+    "kolo"
+   ],
+   "titel": "Verteilung und zytotoxisches Potenzial von NK-Zell-Subpopulationen bei konventionellen und immunprotektiven Anästhesiestrategien: Eine randomisierte Studie bei Patienten mit kolorektalem Karzinom",
+   "quelle": "de Knijff et al., Int J Mol Sci 2026 · PMID 43091981",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass eine immunprotektive Anästhesiestrategie die Verteilung der NK-Zell-Subpopulationen und ihr zytotoxisches Potenzial möglicherweise besser erhalten kann. Wegen der geringen Größe der Veränderungen sollen die Ergebnisse jedoch als explorativ interpretiert werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43091981/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Distribution and Cytotoxic Potential of NK Cell Subsets in Conventional and Immune-Protective Anesthetic Strategies: A Randomized Study in Colorectal Cancer Patients.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43174923",
    "typ": "studie",
    "status": "RCT · Nutrients",
@@ -369,6 +902,25 @@
    "originaltitel": "Predicting Blood Flow in Reconstructed Intestines Based on Abdominal Aortic Calcification and Clinical Effects of Left Colic Artery Preservation in Colorectal Cancer Surgery: A Subanalysis of the HiSCO-09 Study.",
    "pruefung": 2,
    "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42998342",
+   "typ": "studie",
+   "status": "RCT · Nutrition",
+   "datum": "2026-10",
+   "bereich": [
+    "oeso",
+    "periop"
+   ],
+   "titel": "Beurteilung des präoperativen Ernährungsstatus bei Patienten mit Ösophaguskarzinom und der Einfluss einer kurzfristigen Ernährungsintervention auf postoperative Komplikationen: eine prospektive randomisierte kontrollierte Pilotstudie an einem Zentrum",
+   "quelle": "Zhao et al., Nutrition 2027 · PMID 42998342",
+   "kurz": "Die Studie untersucht, ob eine kurzfristige präoperative Ernährungsintervention bei Patienten mit geplanter Ösophagusresektion die postoperativen Komplikationen senkt. Es handelt sich um eine prospektive, randomisierte, kontrollierte Pilotstudie mit einem Zentrum. Die Gesamtrate postoperativer Komplikationen war in der Interventionsgruppe signifikant niedriger (18,5 % vs. 50,0 %, P = 0,021; relatives Risiko 0,37). Diese Reduktion war jedoch im Wesentlichen durch Leberfunktionsstörungen bedingt; ohne diese Komplikation war der Gruppenunterschied nicht mehr signifikant (P = 0,135). In einer explorativen Subgruppenanalyse mit 3-7 Tagen Interventionsdauer zeigte sich weiterhin eine geringere Komplikationsrate (15,7 % vs. 57,9%, P = 0,017).",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42998342/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Assessment of preoperative nutritional status in patients with esophageal cancer and the impact of short-term nutritional intervention on postoperative complications: a single-center prospective pilot randomized controlled clinical trial.",
+   "pruefung": 2
   },
   {
    "id": "pm43044526",
@@ -545,6 +1097,140 @@
    "kurzTyp": "fazit"
   },
   {
+   "id": "pm43145168",
+   "typ": "studie",
+   "status": "RCT · Langenbecks Arch Surg",
+   "datum": "2026-09",
+   "bereich": [
+    "oeso",
+    "periop"
+   ],
+   "titel": "Die Auswirkungen von verbesserter Genesung nach Operationen (ERAS) auf die postoperative Erholung bei Patienten mit distalem Magenkarzinom und Diabetes",
+   "quelle": "Zhang et al., Langenbecks Arch Surg 2026 · PMID 43145168",
+   "kurz": "Untersucht wird, welche Wirkung ERAS auf die Erholung der Magen-Darm-Funktion, die Entzündungsreaktion und blutzuckerbezogene Werte bei Patienten mit Diabetes und distalem Magenkarzinom hat. Es handelt sich um eine prospektive, nicht verblindete randomisierte kontrollierte Studie mit 80 Patienten (je 40 in Kontroll- und ERAS-Gruppe). Die ERAS-Gruppe hatte kürzere Zeiten bis zum ersten Windabgang und zur ersten Stuhlentleerung sowie einen kürzeren Krankenhausaufenthalt. Am ersten postoperativen Tag hatte sie niedrigere Nüchternblutzucker- und Nüchterninsulinwerte, am dritten Tag bestanden keine signifikanten Unterschiede. Am fünften Tag waren CRP, Interleukin-6, Serum-Amyloid A und TNF-α in der ERAS-Gruppe niedriger; die Komplikationsrate unterschied sich nicht signifikant.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43145168/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The impact of enhanced recovery after surgery on postoperative recovery in patients with distal gastric cancer combined with diabetes.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43133276",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Med Imaging",
+   "datum": "2026-09",
+   "bereich": [
+    "oeso"
+   ],
+   "titel": "Radiomics-basierte Modelle zur präoperativen Vorhersage von Hochrisiko-Pathologiemerkmalen beim Magenkarzinom: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Cui et al., BMC Med Imaging 2026 · PMID 43133276",
+   "kurz": "Fazit der Autoren: Die kombinierten Modelle zeigen ein Potenzial für die präoperative Beurteilung von Hochrisiko-Pathologiemerkmalen beim Magenkarzinom. Die Evidenz stammt jedoch überwiegend aus interner Validierung; vor einer klinischen Anwendung sind prospektive multizentrische externe Validierungen erforderlich.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43133276/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Radiomics-based models for the preoperative prediction of high-risk pathological features in gastric cancer: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43113900",
+   "typ": "studie",
+   "status": "Meta-Analyse · Langenbecks Arch Surg",
+   "datum": "2026-09",
+   "bereich": [
+    "oeso",
+    "periop"
+   ],
+   "titel": "Auswirkung postoperativer pulmonaler Komplikationen auf das Überleben nach Gastrektomie wegen Krebs: Metaanalyse auf Basis individueller Patientendaten",
+   "quelle": "Calì et al., Langenbecks Arch Surg 2026 · PMID 43113900",
+   "kurz": "Die Studie untersuchte, wie sich postoperative pulmonale Komplikationen auf das Gesamtüberleben und das krebsspezifische Überleben von Patienten nach einer Gastrektomie wegen Krebs auswirken. Es handelt sich um eine Metaanalyse auf Basis rekonstruierter individueller Patientendaten. Insgesamt wurden 7916 Patienten aus vier retrospektiven Einzelzentrumsstudien analysiert. Bei 6,2 % der Patienten traten postoperative pulmonale Komplikationen auf. Patienten mit solchen Komplikationen hatten nach 60 Monaten ein signifikant geringeres Gesamtüberleben (-14,3 Monate; 95%-KI -21,3 bis -7,2; p < 0,0001) und ein geringeres krebsspezifisches Überleben (-5,5 Monate; 95%-KI -8,7 bis -2,3; p < 0,0001). Innerhalb der ersten 24 Monate war das Sterblichkeitsrisiko erhöht (HR 1,31; 95%-KI 1,08 bis 1,58).",
+   "praxis": "Die Autoren schließen, dass postoperative pulmonale Komplikationen nach Gastrektomie einen klinisch negativen Einfluss auf das langfristige Gesamt- und krebsspezifische Überleben zu haben scheinen. Das höchste Sterblichkeitsrisiko konzentriert sich auf die ersten 24 Monate nach der Operation. Strategien zur Reduktion postoperativer pulmonaler Komplikationen durch optimiertes perioperatives Management sollten verfolgt werden und könnten das langfristige Überleben verbessern.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43113900/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Impact of postoperative pulmonary complications on survival after gastrectomy for cancer: individual patient data meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43099376",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Gastroenterol",
+   "datum": "2026-09",
+   "bereich": [
+    "oeso",
+    "periop"
+   ],
+   "titel": "Vergleichende Wirksamkeit und Sicherheit neoadjuvanter und perioperativer systemischer Therapien bei resektablem, lokal fortgeschrittenem Magen- und gastroösophagealem Übergangskarzinom: eine Netzwerk-Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "Liu et al., BMC Gastroenterol 2026 · PMID 43099376",
+   "kurz": "Fazit der Autoren: Auf Basis der Netzwerkschätzungen und SUCRA-Rangfolgen zeigte CHEMO + IO günstige Signale bei Überleben und pathologischen Ergebnissen, ohne eindeutigen Anstieg postoperativer Komplikationen. Diese Befunde sind im Lichte der Sicherheit und Direktheit der verfügbaren Evidenz zu interpretieren und begründen keine universelle Behandlungshierarchie. Die Therapiewahl sollte direkte Studienevidenz, Wirksamkeit, Sicherheit, Biomarker, Patientenfitness und Durchführbarkeit berücksichtigen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43099376/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative efficacy and safety of neoadjuvant and perioperative systemic therapies for resectable locally advanced gastric and gastroesophageal junction adenocarcinoma: a network meta analysis of randomized controlled trials.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43073789",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Gastroenterol",
+   "datum": "2026-09",
+   "bereich": [
+    "oeso"
+   ],
+   "titel": "Diagnostische Genauigkeit und prognostischer Wert von lncRNA H19 beim Magenkarzinom: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Sun et al., BMC Gastroenterol 2026 · PMID 43073789",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass lncRNA H19 diagnostischen und prognostischen Wert für das Magenkarzinom hat. Angesichts des hohen Verzerrungsrisikos, der erheblichen Heterogenität und der geringen Anzahl an Studien sollten diese Befunde jedoch vorsichtig interpretiert werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43073789/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Diagnostic accuracy and prognostic value of lncRNA H19 in gastric cancer: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43145481",
+   "typ": "studie",
+   "status": "RCT · Biol Sex Differ",
+   "datum": "2026-09",
+   "bereich": [
+    "kolo"
+   ],
+   "titel": "Gut-Mikrobiom-Signaturen bei der Entstehung von Darmkrebs sind bei Frauen ausgeprägter als bei Männern in einer populationsbasierten Screening-Kohorte.",
+   "quelle": "Bucher-Johannessen et al., Biol Sex Differ 2026 · PMID 43145481",
+   "kurz": "Fazit der Autoren: Die Studie zeigt ausgeprägte Geschlechtsunterschiede in den Mikrobiom-Profilen und deutet darauf hin, dass einige Zusammenhänge zwischen Mikrobiom und Läsionen bei Frauen und Männern unterschiedlich sein können. Die Autoren betonen, dass das Geschlecht in zukünftiger mikrobiombasierter Darmkrebsforschung und Prävention berücksichtigt werden sollte.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43145481/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Gut microbiome signatures of colorectal cancer development are more pronounced in women compared to men in a population-based screening cohort.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43145219",
+   "typ": "studie",
+   "status": "Meta-Analyse · Langenbecks Arch Surg",
+   "datum": "2026-09",
+   "bereich": [
+    "kolo"
+   ],
+   "titel": "Chirurgische Intervention trägt zum Überleben bei Patienten mit para-aortischen Lymphknotenmetastasen bei kolorektalem Karzinom bei – eine Meta-Analyse und systematische Übersichtsarbeit",
+   "quelle": "He et al., Langenbecks Arch Surg 2026 · PMID 43145219",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43145219/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Surgical intervention contribute to survival for patients with para-aortic lymph node metastasis from colorectal cancer, a meta-analysis and systematic review.",
+   "pruefung": 2
+  },
+  {
    "id": "pm43199632",
    "typ": "studie",
    "status": "Meta-Analyse · Langenbecks Arch Surg",
@@ -661,6 +1347,84 @@
    "quelleTyp": "pubmed",
    "originaltitel": "Profiling neoadjuvant therapy response in rectal cancer using meta-analysis of publicly available transcriptomic RNA-seq datasets.",
    "pruefung": 2
+  },
+  {
+   "id": "pm43086735",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Cancer",
+   "datum": "2026-08",
+   "bereich": [
+    "oeso",
+    "hpb"
+   ],
+   "titel": "Zusammenhang zwischen Gallensteinen bzw. Cholezystektomie und dem Risiko für Krebserkrankungen des oberen Gastrointestinaltrakts: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Li et al., BMC Cancer 2026 · PMID 43086735",
+   "kurz": "Es wurde untersucht, ob Gallensteine oder eine Cholezystektomie mit dem Risiko für Speiseröhren- und Magenkrebs zusammenhängen. Dazu wurden Fall-Kontroll- und Kohortenstudien bis April 2026 systematisch ausgewertet; die Fallzahl im Abstract wird mit 17 eingeschlossenen Studien angegeben. Für Speiseröhrenkrebs zeigte sich weder bei Gallensteinen (RR 1,05; 95%-KI 0,97-1,14) noch bei Cholezystektomie (RR 0,98; 95%-KI 0,88-1,11) ein Zusammenhang. Für Magenkrebs waren beide positiv assoziiert: Gallensteine (RR 1,25; 95%-KI 1,08-1,44) und Cholezystektomie (RR 1,11; 95%-KI 1,06-1,15). In den Subgruppenanalysen war die Cholezystektomie mit Nicht-Kardia-Magenkrebs assoziiert (RR 1,17; 95%-KI 1,04-1,33), nicht aber mit Kardia-Magenkrebs (RR 0,89; 95%-KI 0,78-1,02); für einige Subgruppen waren die Daten begrenzt.",
+   "praxis": "Gallensteine und Cholezystektomie waren mit einem erhöhten Magenkrebsrisiko assoziiert, und die Cholezystektomie speziell mit Nicht-Kardia-Magenkrebs. Die Autoren betonen, dass weitere große longitudinale Studien nötig sind, um die Zusammenhänge nach Krebsart und Lokalisation zu klären.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43086735/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association between gallstones or cholecystectomy and upper gastrointestinal cancer risk: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43040392",
+   "typ": "studie",
+   "status": "Meta-Analyse · World J Surg Oncol",
+   "datum": "2026-08",
+   "bereich": [
+    "oeso",
+    "periop"
+   ],
+   "titel": "Auswirkungen einer multimodalen Prähabilitation auf die postoperative Erholung nach elektiver Gastrektomie bei Magenkarzinom: systematische Übersicht und Metaanalyse",
+   "quelle": "Liu et al., World J Surg Oncol 2026 · PMID 43040392",
+   "kurz": "Es wurde untersucht, wie sich eine multimodale Prähabilitation vor elektiver Gastrektomie wegen Magenkarzinom auf die postoperative Erholung auswirkt. Die Auswertung umfasste randomisierte kontrollierte Studien mit insgesamt 975 Patienten (483 in der Prähabilitationsgruppe, 492 in der Kontrollgruppe). Die Prähabilitation senkte die Gesamtrate postoperativer Komplikationen (OR = 0,42; 95%-KI 0,31 bis 0,57; P < 0,001) und pulmonaler Komplikationen (OR = 0,37; 95%-KI 0,22 bis 0,63; P < 0,001). Der postoperative Krankenhausaufenthalt verkürzte sich signifikant (MD = -1,55 Tage; 95%-KI -1,89 bis -1,22; P < 0,001). Bei schweren Komplikationen und 30-Tage-Wiederaufnahmen zeigten sich keine signifikanten Unterschiede.",
+   "praxis": "Die Multimodale Prähabilitation vor elektiver Gastrektomie wegen Magenkarzinom scheint die chirurgische Erholung zu verbessern, indem sie Komplikationen insgesamt und pulmonale Komplikationen reduziert und den Krankenhausaufenthalt verkürzt. Größere randomisierte Studien sind nötig, um diese Vorteile zu bestätigen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43040392/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Impact of multimodal prehabilitation on surgical recovery after elective gastrectomy for gastric cancer: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43004201",
+   "typ": "studie",
+   "status": "RCT · BMC Anesthesiol",
+   "datum": "2026-08",
+   "bereich": [
+    "adipo",
+    "periop"
+   ],
+   "titel": "Vergleich des QLB-Blocks und des TAP-Blocks bei krankhaft adipösen Patienten: eine randomisiert-kontrollierte Studie",
+   "quelle": "Koc et al., BMC Anesthesiol 2026 · PMID 43004201",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43004201/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparison of QLB block and TAP block in morbid obese patients: a randomized controlled study.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42983403",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Med",
+   "datum": "2026-08",
+   "bereich": [
+    "oeso"
+   ],
+   "titel": "Wirksamkeit von Anti-PD-1/PD-L1 plus Chemotherapie bei therapienaiver, fortgeschrittener HER2-negativer Magenadenokarzinom in verschiedenen PD-L1-Intervallen: eine aktualisierte Metaanalyse und eine rekonstruierte Analyse individueller Patientendaten",
+   "quelle": "Chen et al., BMC Med 2026 · PMID 42983403",
+   "kurz": "Untersucht wurde, ob die Zugabe von PD-1/PD-L1-Inhibitoren zur Chemotherapie bei fortgeschrittenem HER2-negativem Magen- bzw. gastroösophagealem Übergangskarzinom in Abhängigkeit vom kombinierten positiven Score (CPS) wirkt. Ausgewertet wurden randomisierte kontrollierte Studien, in denen Chemo-Immuntherapie mit alleiniger Chemotherapie verglichen wurde; eine Fallzahl wird im Abstract nicht genannt. Die Zugabe von PD-1/PD-L1-Inhibitoren verbesserte das Gesamtüberleben signifikant in der Subgruppe mit CPS ≥ 10 (Hazard Ratio 0,67; 95%-KI 0,61-0,73). In den Subgruppen CPS < 1 und CPS 5-9 zeigte sich kein Vorteil; in der Subgruppe CPS 1-4 nur ein marginaler Nutzen. Sowohl bei CPS < 1 als auch bei CPS ≥ 10 verbesserte die Kombination das progressionsfreie Überleben und die objektive Ansprechrate gegenüber alleiniger Chemotherapie.",
+   "praxis": "CPS ≥ 10 definiert eine Subgruppe, die den größten Nutzen aus der Chemo-Immuntherapie zieht, und unterstützt diesen Wert als klinisch aussagekräftigen Schwellenwert für die PD-1-Inhibitor-Therapie bei fortgeschrittenem GEAC. Patienten mit CPS < 10 können jedoch weiterhin von der Chemo-Immuntherapie profitieren, wenn die Tumorverkleinerung das primäre Behandlungsziel ist.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42983403/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy of anti-PD-1/PD-L1 plus chemotherapy in treatment-naïve advanced HER2-negative gastric adenocarcinoma among different PD-L1 intervals: an updated meta-analysis and reconstructed individual patient-level data analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42593716",
