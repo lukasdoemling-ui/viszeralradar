@@ -1,54 +1,265 @@
 {
  "version": 1,
- "generated": "2026-12-20T09:39:49.163Z",
+ "generated": "2026-12-21T10:58:30.319Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-20T09:34:08.094Z",
+  "lauf": "2026-12-21T10:53:16.975Z",
   "ki": "Claude",
-  "versucht": 41,
-  "kurzOk": 37,
-  "irrelevant": 1,
-  "nachgeholt": 1,
+  "versucht": 40,
+  "kurzOk": 31,
+  "irrelevant": 3,
+  "nachgeholt": 0,
   "gruende": {
-   "zu lang": 23,
-   "Gegenprüfung: nicht belegt": 154,
-   "Zahl nicht in der Quelle": 12,
-   "nichts eindeutig belegt – nur Titel": 3,
+   "Zahl nicht in der Quelle": 16,
+   "Gegenprüfung: nicht belegt": 147,
+   "nichts eindeutig belegt – nur Titel": 5,
+   "zu lang": 15,
+   "Gegenprüfung nicht möglich": 1,
    "Empfehlung, die nicht in der Quelle steht": 1
   },
   "beispiele": [
    {
-    "pmid": "43004201",
+    "pmid": "40689834",
     "nichtBelegt": [
-     "Es handelt sich um eine randomisiert-kontrollierte Studie mit 126 analysierten Patienten (Kontrollgruppe 44, TAP-Gruppe 42, QLB-2-Gruppe 40). (Zahl nicht in der Quelle: 126)",
-     "Verglichen werden der TAP-Block und der QLB-2-Block hinsichtlich postoperativer Schmerzen (VAS) und Morphinverbrauch nach laparoskopischer Schlauchmagenresektion.",
-     "Die Dauer des Blocks war in der QLB-2-Gruppe signifikant länger als in der TAP-Gruppe (p = 0,001)."
+     "Es handelt sich um eine prospektive Kohortenstudie zur Qualitätsverbesserung mit randomisierter Zuordnung der Erinnerungsgruppen; 1600 Patienten erhielten den FIT per Post, 1769 Patienten in der Klinik. (Zahl nicht in der Quelle: 1600)",
+     "Es handelt sich um eine prospektive Kohortenstudie zur Qualitätsverbesserung mit randomisierter Zuordnung der Erinnerungsgruppen; 1600 Patienten erhielten den FIT per Post, 1769 Patienten in der Klinik.",
+     "Die Rücklaufrate (36%) und die Rate der auswertbaren Ergebnisse (34%) waren beim postalischen FIT signifikant höher als beim FIT in der Klinik (Rücklauf 28%, Ergebnisse 24%; jeweils P <0,0001)."
     ]
    },
    {
-    "pmid": "43145219",
+    "pmid": "42700536",
     "nichtBelegt": [
-     "Es wurde untersucht, ob die Lymphadenektomie der para-aortischen Lymphknoten (PALND) bei kolorektalem Karzinom mit para-aortischen Lymphknotenmetastasen das Überleben verbessert, verglichen mit nicht-chirurgischer Behandlung.",
-     "Die Ein-Jahres-...",
-     "Trotz der inhärenten Limitationen retrospektiver Daten unterstützen die Befunde, die chirurgische Resektion als eine praktikable Behandlungsoption bei geeigneten Patienten in Betracht zu ziehen."
+     "Die Studie untersucht, ob die Kombination aus präemptivem Nalbuphin und subkostalem TAPB die postoperative Schmerzkontrolle bei laparoskopischer Leberresektion verbessert.",
+     "In der Gruppe Nalbuphin + TAPB waren die NRS-Schmerzwerte zu den postoperativen Zeitpunkten signifikant niedriger als in den beiden anderen Gruppen, die BCS-Werte signifikant höher (jeweils p < 0,05).",
+     "Während Intubation, Hautschnitt und sofort nach Extubation waren MAP und HR in den Gruppen Nalbuphin + TAPB und TAPB signifikant niedriger als in der Kontrollgruppe."
     ]
    },
    {
-    "pmid": "43112297",
+    "pmid": "42679488",
     "nichtBelegt": [
-     "Die Studie untersuchte, ob die hyperthermische intraperitoneale Chemotherapie (HIPEC) zusammen mit zytoreduktiver Chirurgie und systemischer Therapie bei Patienten mit kolorektalem Karzinom und peritonealen Metastasen die Prognose verbessert.",
-     "Die Hinzunahme von HIPEC verbesserte das Gesamtüberleben signifikant (HR = 0,60; 95%-KI: 0,51 bis 0,70; p < 0,001), was einer Mortalitätsreduktion von 40% entspricht.",
-     "Das progressionsfreie Überleben war ebenfalls signifikant verbessert (HR = 0,51; 95%-KI: 0,30 bis 0,87; p = 0,013)."
+     "Die Wirksamkeit und Sicherheit der Glutaminsupplementation bei Patienten nach Leberchirurgie gilt als umstritten.",
+     "In der Glutamingruppe waren Immunparameter (IgA, IgM, CD3, CD4, CD4/CD8) höher und Entzündungsmarker (CRP, TNF-α, IL-1, IL-6, IL-8) niedriger als in der Kontrollgruppe.",
+     "Leberwerte ALT und AST sanken, CHE stieg, und Serumproteine (ALB, PA, TP) waren erhöht."
+    ]
+   },
+   {
+    "pmid": "43206882",
+    "nichtBelegt": [
+     "Langfristige Schmerzwerte und die EuraHS-Lebensqualität unterschieden sich nicht; Hämatome/Seromen hingen nicht vom Tackereinsatz ab, wohl aber von der Defektgröße.",
+     "Ein Rezidiv trat in einer Patientin der Gruppe ohne Fixierung auf, ohne statistische Signifikanz.",
+     "Die Autoren halten eine selektive statt routinemäßiger Fixierung für erwägenswert, betonen aber, dass Ergebnisse zu seltenen Ereignissen wie Rezidiven wegen der kleinen Fallzahl nur vorsichtig zu interpretieren sind und größere Studien zur Bestätigung der langfristigen Sicherheit nötig sind."
+    ]
+   },
+   {
+    "pmid": "43170593",
+    "nichtBelegt": [
+     "Der Effekt schien bei einem BMI von mindestens 40 kg/m² ähnlich zu sein, doch dieser explorative Subgruppenbefund muss in ausreichend großen Studien bestätigt werden. (Empfehlung, die nicht in der Quelle steht)"
     ]
    }
   ],
-  "zweiterVersuch": 35,
-  "nurFazit": 23
+  "zweiterVersuch": 33,
+  "nurFazit": 21
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43188849",
+   "typ": "studie",
+   "status": "RCT · Cancer",
+   "datum": "2026-12",
+   "bereich": [
+    "hpb"
+   ],
+   "titel": "Eine randomisierte kontrollierte Studie zur Untersuchung der vorläufigen Wirksamkeit von PAL-CHW-PDAC, einer digital unterstützten, von Gemeindegesundheitshelfern (CHW) durchgeführten Intervention zur Erleichterung einer gestuften palliativen Versorgung bei Patienten mit Pankreaskarzinom.",
+   "quelle": "Thiruvengadam et al., Cancer 2026 · PMID 43188849",
+   "kurz": "Fazit der Autoren: PAL-CHW-PDAC zeigte Machbarkeit sowie einen Trend zu einer verbesserten Symptomlast, einer Reduktion der Belastung der Patienten, einer besseren Vorbereitung der Angehörigen und einer verstärkten Inanspruchnahme unterstützender Versorgung. Die Autoren sehen in Gemeindegesundheitshelfern eine skalierbare Personalgruppe, um Lücken in der spezialisierten Palliativversorgung in der hochakuten gastrointestinalen Onkologie zu schließen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43188849/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A randomized controlled trial to evaluate the preliminary efficacy of PAL-CHW-PDAC, a digitally enhanced CHW-led intervention to facilitate stepped palliative care in patients with pancreatic cancer.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43187063",
+   "typ": "studie",
+   "status": "RCT · Acta Anaesthesiol Scand",
+   "datum": "2026-12",
+   "bereich": [
+    "hpb",
+    "periop"
+   ],
+   "titel": "Hämostatische Effekte von Argipressin bei Leberresektion: Eine vorab festgelegte Substudie einer randomisierten Studie",
+   "quelle": "Skagervik et al., Acta Anaesthesiol Scand 2027 · PMID 43187063",
+   "kurz": "Fazit der Autoren: Perioperatives Argipressin während der Leberresektion war mit einem vorübergehenden Anstieg der VWF-Aktivität und des FVIII verbunden, ohne Effekte auf die globale Hämostase in der Thrombelastometrie.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43187063/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Hemostatic Effects of Argipressin in Hepatic Resection: A Predefined Substudy of a Randomized Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43190806",
+   "typ": "studie",
+   "status": "Meta-Analyse · Hernia",
+   "datum": "2026-12",
+   "bereich": [
+    "hernie",
+    "mic"
+   ],
+   "titel": "Wirksamkeit und Sicherheit der Single-Incision- im Vergleich zur konventionellen Multiport-laparoskopischen total extraperitonealen Versorgung von Leistenhernien: eine aktualisierte systematische Übersichtsarbeit und Metaanalyse.",
+   "quelle": "Zhang et al., Hernia 2026 · PMID 43190806",
+   "kurz": "Es wird verglichen, ob die Single-Incision-laparoskopische total extraperitoneale Hernienversorgung (SIL-TEP) gegenüber der konventionellen Multiport-TEP (MTL-TEP) bei erwachsenen Patienten mit Leistenhernien Vorteile bietet. Die Autoren werteten randomisierte und nicht randomisierte vergleichende Studien aus; die Fallzahl umfasst insgesamt 2.368 Patienten aus 20 Studien. SIL-TEP hatte eine längere Operationszeit (MD 7,74 min, 95%-KI 4,13 bis 11,35; P < 0,001; I² = 90%). Die Schmerzwerte 24 Stunden postoperativ waren niedriger (MD - 0,48, 95%-KI - 0,90 bis - 0,06; P = 0,03; I² = 95%), ebenso die Gesamtrate postoperativer Komplikationen (OR 0,72, 95%-KI 0,56 bis 0,92; P = 0,009; I² = 24%). Krankenhausaufenthalt und Rezidivrate unterschieden sich nicht signifikant.",
+   "praxis": "SIL-TEP erscheint bei ausgewählten erwachsenen Patienten machbar und sicher und kann moderate kurzfristige Vorteile bringen. Die längere Operationszeit, die erhebliche Heterogenität und die uneinheitliche Komplikationsberichterstattung schränken das Vertrauen in die Ergebnisse jedoch ein. Die aktuelle Evidenz unterstützt keinen routinemäßigen Ersatz der MTL-TEP; SIL-TEP sollte vor allem in erfahrenen Händen in Betracht gezogen werden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43190806/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy and safety of single-incision versus conventional multi-port laparoscopic totally extraperitoneal repair for inguinal hernia: an updated systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43170985",
+   "typ": "studie",
+   "status": "RCT · Hernia",
+   "datum": "2026-12",
+   "bereich": [
+    "hernie",
+    "mic",
+    "periop"
+   ],
+   "titel": "Ultraschallgesteuerter Quadratus-lumborum-Block am lateralen supra-arkuären Ligament zur postoperativen Analgesie bei laparoskopischer Leistenhernienreparatur: eine randomisierte kontrollierte Studie",
+   "quelle": "Fu et al., Hernia 2026 · PMID 43170985",
+   "kurz": "Die Studie verglich die analgetische Wirksamkeit eines neuen Quadratus-lumborum-Blocks am lateralen supra-arkuären Ligament mit einem anterioren Quadratus-lumborum-Block und einem Transversus-abdominis-Plane-Block bei Patienten mit laparoskopischer Leistenhernienreparatur. Insgesamt wurden 90 männliche Patienten randomisiert in drei Gruppen zu je 30 Patienten eingeteilt. Der Opioidverbrauch innerhalb von 24 Stunden nach der Operation (Morphinäquivalent) war in der neuen Blockgruppe signifikant niedriger als in den beiden Vergleichsgruppen (4,0 mg gegenüber 16,0 mg und 26,0 mg; P < 0,001). Die Schmerzwerte waren in der neuen Gruppe zu mehreren Zeitpunkten niedriger, die Mobilisation und das Einsetzen der Darmtätigkeit erfolgten früher, und Schwindel trat seltener auf (3,3 % gegenüber 26,7 % in der TAP-Gruppe). Blockbedingte Nebenwirkungen traten nicht auf.",
+   "praxis": "Der neue Block zeigt vorläufige Hinweise auf eine bessere Analgesie und einen opioidsparenden Effekt im Vergleich zum anterioren Quadratus-lumborum-Block und zum Transversus-abdominis-Plane-Block bei Patienten mit laparoskopischer Leistenhernienreparatur.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43170985/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Ultrasound-guided quadratus lumborum block at the lateral supra-arcuate ligament for postoperative analgesia in laparoscopic inguinal hernia repair: a randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43188668",
+   "typ": "studie",
+   "status": "Meta-Analyse · Colorectal Dis",
+   "datum": "2026-12",
+   "bereich": [
+    "adipo",
+    "prokto"
+   ],
+   "titel": "Wirkung der bariatrischen Chirurgie auf die Analinkontinenz: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Mena et al., Colorectal Dis 2026 · PMID 43188668",
+   "kurz": "Fazit der Autoren: Die bariatrische Chirurgie hat keinen nachweisbaren Effekt auf die Gesamtprävalenz der Analinkontinenz. Bei Patienten, die schon vor der Operation inkontinent sind, führt sie jedoch zu einer klinisch bedeutsamen Verringerung des Schweregrads, was das Hauptergebnis dieser Übersicht ist. Die aktuelle Evidenz zeigt keinen nachweisbaren Unterschied zwischen Sleeve-Gastrektomie und Magenbypass. Künftige Studien sollten bei jedem Patienten ein validiertes Instrument einsetzen, Schweregrade und Typen (Stuhl und Flatus) unterscheiden und die Verfahren unter Berücksichtigung des Ausgangswerts vergleichen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43188668/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of Bariatric Surgery on Anal Incontinence: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43182126",
+   "typ": "leitlinie",
+   "status": "Meta-Analyse · Br J Surg",
+   "datum": "2026-12",
+   "bereich": [
+    "adipo",
+    "hpb"
+   ],
+   "titel": "Metabolische bariatrische Chirurgie bei Patienten mit Adipositas und metabolischer dysfunktionsassoziierter Steatotischer Lebererkrankung (MASLD): GRADE-basierte Positionserklärung der International Federation for the Surgery and Other Therapies for Obesity (IFSO)",
+   "quelle": "De Luca et al., Br J Surg 2026 · PMID 43182126",
+   "kurz": "Fazit der Autoren: Die metabolische bariatrische Chirurgie ist laut den Autoren ein sicheres primäres therapeutisches Verfahren für Patienten mit Adipositas und MASLD und scheint eine bessere histologische Remission sowie zusätzliche systemische Vorteile zu bieten. Aufgrund von Evidenz niedriger Qualität sollte dies jedoch als bedingt betrachtet werden, und es werden ausreichend gepowerte Studien benötigt, die die Chirurgie mit neuen Medikamenten zur Adipositastherapie und lebergerichteten Therapien vergleichen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43182126/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Metabolic bariatric surgery in patients with obesity and metabolic dysfunction-associated steatotic liver disease (MASLD): GRADE-based International Federation for the Surgery and Other Therapies for Obesity (IFSO) position statement.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43170593",
+   "typ": "studie",
+   "status": "RCT · Clin Ter",
+   "datum": "2026-12",
+   "bereich": [
+    "periop",
+    "adipo"
+   ],
+   "titel": "Ultraschallgesteuerter Erector-spinae-Plane-Block versus Transversus-abdominis-Plane-Block zur Schmerzkontrolle nach Kaiserschnitt bei Frauen mit Adipositas und morbider Adipositas: Eine stratifizierte randomisierte klinische Studie",
+   "quelle": "Ali et al., Clin Ter 2027 · PMID 43170593",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43170593/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Ultrasound-Guided Erector Spinae Plane Block Versus Transversus Abdominis Plane Block for Pain Control After Cesarean Section in Women with Obesity and Morbid Obesity: A Stratified Randomized Clinical Study.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43200972",
+   "typ": "studie",
+   "status": "Meta-Analyse · Front Endocrinol (Lausanne)",
+   "datum": "2026-12",
+   "bereich": [
+    "endokrin"
+   ],
+   "titel": "Wert der ultraschallbasierten Radiomics bei der Unterscheidung benigner und maligner Schilddrüsenknoten: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Jin et al., Front Endocrinol (Lausanne) 2026 · PMID 43200972",
+   "kurz": "Ziel war die systematische Bewertung der diagnostischen Leistung von Radiomics zur Unterscheidung benigner und maligner Schilddrüsenknoten. Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse, in die 38 Studien mit 9122 Schilddrüsenknoten-Läsionen eingeschlossen wurden. Die gepoolte Sensitivität betrug 0,850 (95%-KI: 0,80-0,89), die gepoolte Spezifität 0,833 (95%-KI: 0,79-0,87) und die gepoolte AUC 0,91. Die gepoolte positive Likelihood-Ratio lag bei 5,09 (95%-KI: 4,04-6,40), die negative bei 0,18 (95%-KI: 0,14-0,24).",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200972/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Value of ultrasound-based radiomics in the differentiation of benign and malignant thyroid nodules: a systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43170594",
+   "typ": "studie",
+   "status": "RCT · Clin Ter",
+   "datum": "2026-12",
+   "bereich": [
+    "endokrin",
+    "periop"
+   ],
+   "titel": "Untersuchung der Wirkung von prophylaktischem Dexamethason auf postoperative Übelkeit, Erbrechen, Schmerzen und Stimmfunktion nach totaler Thyreoidektomie. Eine prospektive randomisierte kontrollierte Studie.",
+   "quelle": "Nafie et al., Clin Ter 2027 · PMID 43170594",
+   "kurz": "Fazit der Autoren: Die präoperative Gabe von Dexamethason reduziert laut Autoren postoperative Schmerzen und Stimmstörungen nach totaler Thyreoidektomie und könnte eine Rolle bei der Verringerung postoperativer Übelkeit spielen. Die Autoren empfehlen den prophylaktischen Einsatz als Teil der perioperativen Versorgung bei Thyreoidektomie.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43170594/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Study of effect of Prophylactic Dexamethazone on postoperative nausea, vomiting, pain and vocal function after total thyroidectomy. A prospective randomized controlled study.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43204833",
+   "typ": "studie",
+   "status": "RCT · Br J Surg",
+   "datum": "2026-12",
+   "bereich": [
+    "notfall"
+   ],
+   "titel": "Nicht-operative Behandlung der unkomplizierten akuten Appendizitis: Abschätzung möglicher Kosten- und Ressourceneinsparungen in der nordischen Region",
+   "quelle": "Suominen et al., Br J Surg 2026 · PMID 43204833",
+   "kurz": "Die Studie untersucht, wie groß die Kosten- und Ressourceneinsparungen auf gesellschaftlicher Ebene wären, wenn unkomplizierte akute Appendizitiden primär mit Antibiotika statt mit Appendektomie behandelt werden. Grundlage ist die randomisierte Studie APPAC II mit Patienten mit CT-gesichert unkomplizierter akuter Appendizitis; die Abstract-Angaben nennen keine Fallzahl. Die Initialtherapie mit Antibiotika war pro Patient 2198 € günstiger als die laparoskopische Appendektomie. In Finnland würden bei 10-50 % der Patienten jährlich 1,6-8,1 Mio. € eingespart und 721-3607 OP-Stunden frei; auf nordischer Ebene 7,8-39,2 Mio. € und 3329-16 644 OP-Stunden.",
+   "praxis": "Auf gesellschaftlicher Ebene würde die antibiotische Behandlung der unkomplizierten akuten Appendizitis zu erheblichen Einsparungen bei Behandlungskosten und OP-Ressourcen führen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43204833/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Non-operative treatment of uncomplicated acute appendicitis: evaluation of potential cost and resource savings in the Nordic region.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
   {
    "id": "pm43152909",
    "typ": "studie",
@@ -367,6 +578,104 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "The role of various probiotics during colorectal cancer treatment: a systematic review and network meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43044180",
+   "typ": "studie",
+   "status": "Meta-Analyse · Cancer Treat Rev",
+   "datum": "2026-11",
+   "bereich": [
+    "hpb",
+    "periop"
+   ],
+   "titel": "Überlebensergebnisse nach neoadjuvanter Therapie bei resezierbarem Cholangiokarzinom: systematische Übersichtsarbeit und Meta-Analyse rekonstruierter individueller Patientendaten",
+   "quelle": "Trovato et al., Cancer Treat Rev 2026 · PMID 43044180",
+   "kurz": "Es wurde untersucht, ob eine neoadjuvante systemische Therapie vor der Operation bei resezierbarem Gallenwegskarzinom (BTC) machbar ist und welche chirurgischen Ergebnisse, Ansprechraten und Überlebensdaten damit verbunden sind. Eingeschlossen wurden sechs prospektive Studien (Phase II-III) mit sieben aktiven Behandlungsarmen; eine Gesamtfallzahl nennt das Abstract nicht. Die Operation nach neoadjuvanter Therapie wurde in gepoolt 79,0% (95% KI 63,0-89,0) abgeschlossen, kurativ resezierbar waren gepoolt 71,0% (95% KI 54,0-84,0). Die gepoolte objektive Ansprechrate lag bei 21,2% (95% KI 9,0-42,3). Das gepoolte Gesamtüberleben betrug 84,0% nach 12 Monaten, 63,0% nach 24 Monaten und 51,0% nach 36 Monaten.",
+   "praxis": "Die neoadjuvante systemische Therapie ist bei ausgewählten Patienten mit resezierbarem BTC machbar, wobei ein erheblicher Anteil letztlich keine kurative Operation erhält. Die Autoren sehen Evidenz, die weitere Untersuchung perioperativer Strategien, besonders bei Hochrisikoerkrankung, stützt; vor einer routinemäßigen Anwendung sind randomisierte Studien gegen aktuelle Operation-zuerst-Ansätze erforderlich.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43044180/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Survival outcomes following neoadjuvant therapy for resectable cholangiocarcinoma: a systematic review and reconstructed individual patient data meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42970668",
+   "typ": "studie",
+   "status": "RCT · J Clin Oncol",
+   "datum": "2026-11",
+   "bereich": [
+    "hpb"
+   ],
+   "titel": "Immunchemotherapie bei grenzwertig resektablem oder lokal fortgeschrittenem Pankreaskarzinom: Eine randomisierte kontrollierte Studie",
+   "quelle": "Bai et al., J Clin Oncol 2026 · PMID 42970668",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass die Zugabe von PD-1-Blockade zu modifiziertem FOLFIRINOX das EFS signifikant verbesserte, ohne die behandlungsbedingte Toxizität oder die chirurgische Morbidität bei Patienten mit BRPC oder LAPC zu erhöhen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42970668/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Immunochemotherapy for Borderline Resectable or Locally Advanced Pancreatic Cancer: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42995505",
+   "typ": "studie",
+   "status": "Meta-Analyse · World J Surg",
+   "datum": "2026-11",
+   "bereich": [
+    "endokrin",
+    "mic"
+   ],
+   "titel": "Vergleichende Wirksamkeit moderner Hämostasegeräte in der Schilddrüsenchirurgie: Eine Netzwerk-Metaanalyse zu chirurgischer Sicherheit und operativer Effizienz",
+   "quelle": "Kim et al., World J Surg 2026 · PMID 42995505",
+   "kurz": "Fazit der Autoren: Fortschrittliche Energiegeräte verbessern die operative Effizienz und sind mit günstigen frühen postoperativen Ergebnissen assoziiert, ohne dass ein klarer Hinweis auf mehr schwere Komplikationen besteht. Seltene schwere Komplikationen können jedoch endgültige Sicherheitsvergleiche einschränken. Ultraschallgeräte zeigten Vorteile bei mehreren operativen Ergebnissen, die Rangfolgen der Behandlungen sind aber nicht als eindeutiger Beleg für eine klinische Überlegenheit zu werten.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42995505/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative Effectiveness of Contemporary Hemostatic Devices in Thyroidectomy: A Network Meta-Analysis of Surgical Safety and Operative Efficiency.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42986546",
+   "typ": "studie",
+   "status": "RCT · World J Surg",
+   "datum": "2026-11",
+   "bereich": [
+    "periop",
+    "notfall"
+   ],
+   "titel": "Gastrointestinale Stimulation zur Prävention eines postoperativen Ileus nach ausgedehnten Operationen (STIMULATE) – eine Pilot-Machbarkeitsstudie",
+   "quelle": "Martensen et al., World J Surg 2026 · PMID 42986546",
+   "kurz": "Es wird untersucht, ob die direkte elektrische Stimulation des Magens bei Patienten nach großen Bauchoperationen sicher und durchführbar ist. Die Studie ist eine einzentrige, randomisierte, verblindete Machbarkeitsstudie. Von 63 geeigneten Patienten stimmten 27 (43 %) zu, 20 wurden randomisiert. Die Behandlung wurde gut vertragen; die Abschlussrate betrug 8/10 in der Interventionsgruppe und 9/10 in der Kontrollgruppe. Muskelkrämpfe der Bauchmuskulatur waren das häufigste unerwünschte Ereignis in beiden Gruppen.",
+   "praxis": "Die elektrische Stimulation erscheint sicher, durchführbar und gut verträglich. Die Studie unterstützt weitere klinische Studien zur elektrischen Stimulation als Prävention des postoperativen Ileus.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42986546/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Gastrointestinal Stimulation as a Prevention of Postoperative Ileus Following Extensive Surgery (STIMULATE)- a Pilot Feasibility Study.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42973154",
+   "typ": "studie",
+   "status": "RCT · World J Surg",
+   "datum": "2026-11",
+   "bereich": [
+    "notfall"
+   ],
+   "titel": "Eine einmal tägliche Dosis Metronidazol ist bei Kindern mit perforierter Appendizitis nicht unterlegen gegenüber drei täglichen Dosen: Eine randomisierte Studie unter Alltagsbedingungen",
+   "quelle": "Aguiar et al., World J Surg 2026 · PMID 42973154",
+   "kurz": "Fazit der Autoren: Die einmal tägliche Gabe von Metronidazol mit Gentamicin war in der Wirksamkeit nicht unterlegen gegenüber dem fraktionierten Schema bei Kindern mit perforierter Appendizitis. Das vereinfachte Schema senkte die Metronidazol-Kosten.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42973154/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A Single Daily Dose of Metronidazole is Non-Inferior to Three Daily Doses in Children With Perforated Appendicitis: A Real-World Randomized Trial.",
    "pruefung": 2,
    "kurzTyp": "fazit"
   },
@@ -904,6 +1213,64 @@
    "kurzTyp": "fazit"
   },
   {
+   "id": "pm43199912",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Cancer",
+   "datum": "2026-10",
+   "bereich": [
+    "hpb"
+   ],
+   "titel": "Dynamischer Skelettmuskelabbau sagt ein schlechteres Überleben bei hepatozellulärem Karzinom voraus: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Tian et al., BMC Cancer 2026 · PMID 43199912",
+   "kurz": "Es wurde untersucht, ob ein im Behandlungsverlauf auftretender Verlust von Skelettmuskulatur mit dem Gesamtüberleben bei Patienten mit hepatozellulärem Karzinom (HCC) zusammenhängt. Es handelt sich um eine systematische Übersichtsarbeit und Metaanalyse von Prognosefaktor-Studien mit insgesamt 2.844 Patienten. Ein dynamischer Skelettmuskelabbau war signifikant mit einem schlechteren Gesamtüberleben assoziiert (gepoolte Hazard Ratio 2,28; 95%-KI 1,72–3,01; I² = 56 %). Das 95%-Prädiktionsintervall lag bei 1,15–4,50. Die Richtung des Zusammenhangs blieb in allen vorab festgelegten Sensitivitätsanalysen konsistent.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43199912/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Dynamic skeletal muscle deterioration predicts poorer survival in hepatocellular carcinoma: a systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42935121",
+   "typ": "studie",
+   "status": "Meta-Analyse · World J Surg",
+   "datum": "2026-10",
+   "bereich": [
+    "hpb",
+    "periop"
+   ],
+   "titel": "Die Wirksamkeit von Prähabilitation auf chirurgische Ergebnisse bei Pankreaschirurgie: Eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Noba et al., World J Surg 2026 · PMID 42935121",
+   "kurz": "Untersucht wird, welchen Einfluss multimodale Prähabilitationsprogramme auf postoperative Ergebnisse bei Patienten mit elektiver Pankreasresektion haben. Eingeschlossen wurden 12 Studien (2 RCTs und 10 vergleichende Beobachtungsstudien) mit insgesamt 1841 Patienten; die RCT-Analyse umfasste 128 Patienten. Prähabilitation war mit signifikant weniger postoperativen Komplikationen insgesamt (RR 0,85; 95% KI 0,76-0,95; p = 0,005) und weniger Ereignissen einer verzögerten Magenentleerung (DGE) (RR 0,77; 95% KI 0,63-0,94; p = 0,01) assoziiert. In der RCT-Analyse blieben diese Effekte für Komplikationen insgesamt (RR 0,53; 95% KI 0,36-0,77; p = 0,001) und DGE (RR 0,34; 95% KI 0,13-0,87; p = 0,02) signifikant.",
+   "praxis": "Die Übersicht deutet auf einen möglichen Morbiditätsvorteil der Prähabilitation bei Komplikationen insgesamt und verzögerter Magenentleerung hin. Die Evidenz stammt überwiegend aus Beobachtungsdaten mit nur zwei kleinen RCTs; die Befunde sind explorativ und müssen in ausreichend großen randomisierten Studien bestätigt werden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42935121/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The Effectiveness of Prehabilitation on Surgical Outcomes in Pancreatic Surgery: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42924569",
+   "typ": "studie",
+   "status": "Meta-Analyse · World J Surg",
+   "datum": "2026-10",
+   "bereich": [
+    "notfall",
+    "kolo"
+   ],
+   "titel": "Chirurgisches versus konservatives Management bei adhäsivem Dünndarmileus: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Zhou et al., World J Surg 2026 · PMID 42924569",
+   "kurz": "Verglichen werden chirurgisches und konservatives Vorgehen beim adhäsiven Dünndarmileus bei Erwachsenen und Kindern. Die Studie schloss 205.717 Patienten aus 45 Studien ein. Die chirurgische Behandlung war möglicherweise mit einem geringeren Risiko für Rezidive innerhalb von 5 Jahren verbunden (OR = 0,41; 95%-KI 0,30-0,56; niedrige Evidenzsicherheit). Sie war möglicherweise mit höherer Krankenhausmortalität, mehr Komplikationen im Krankenhaus und längerer Krankenhausverweildauer verbunden, jeweils mit sehr niedriger Evidenzsicherheit. Bei der Reoperation innerhalb von 5 Jahren zeigte sich kein statistisch signifikanter Unterschied.",
+   "praxis": "Die Autoren schreiben, dass chirurgisches Vorgehen mit einem geringeren Rezidivrisiko innerhalb von 5 Jahren einhergehen kann, aber auch mit höherer Krankenhausmortalität, mehr Komplikationen und längerer Verweildauer. Diese Befunde sind wegen erheblicher Heterogenität und Verzerrungsrisiko mit Vorsicht zu interpretieren.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42924569/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Surgical Versus Conservative Management for Adhesive Small Bowel Obstruction: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm42998342",
    "typ": "studie",
    "status": "RCT · Nutrition",
@@ -1093,6 +1460,235 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Subtotal Colectomy vs Total Colectomy for Slow-Transit Constipation: 1-Year Outcomes of the STOPS Randomized Clinical Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42820904",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Clin Gastroenterol Hepatol",
+   "datum": "2026-09",
+   "bereich": [
+    "hpb"
+   ],
+   "titel": "AGA Clinical Practice Update zur Überwachung von pankreatischen zystischen Läsionen und hepatozellulärem Karzinom bei älteren Erwachsenen: Expertenübersicht",
+   "quelle": "Das et al., Clin Gastroenterol Hepatol 2027 · PMID 42820904",
+   "kurz": "Fazit der Autoren: Die Autoren empfehlen eine patientenzentrierte, gemeinsame Entscheidungsfindung unter Berücksichtigung von Nutzen und Schaden, Begleiterkrankungen und Lebenserwartung. Die Empfehlungen haben keine formalen Evidenzgrade, da keine systematischen Reviews durchgeführt wurden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42820904/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "AGA Clinical Practice Update on Surveillance of Pancreatic Cystic Lesions and Hepatocellular Carcinoma in Older Adults: Expert Review.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42816596",
+   "typ": "studie",
+   "status": "RCT · Nat Med",
+   "datum": "2026-09",
+   "bereich": [
+    "hpb"
+   ],
+   "titel": "Intravenöses hyaluronidase-exprimierendes onkolytisches Adenovirus mit Chemotherapie beim metastasierten Pankreaskarzinom: eine randomisierte Phase-2b-Studie.",
+   "quelle": "Garcia-Carbonero et al., Nat Med 2026 · PMID 42816596",
+   "kurz": "Fazit der Autoren: Die Autoren sehen ihre Ergebnisse als weitere Unterstützung für VCN-01 in Kombination mit GnP als Erstlinientherapie beim metastasierten duktalen Adenokarzinom des Pankreas und halten eine Evaluation in einer verblindeten Phase-3-Studie für gerechtfertigt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42816596/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Intravenous hyaluronidase-expressing oncolytic adenovirus with chemotherapy in metastatic pancreatic cancer: a randomized phase 2b trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42801473",
+   "typ": "studie",
+   "status": "Meta-Analyse · Nutr Cancer",
+   "datum": "2026-09",
+   "bereich": [
+    "hpb"
+   ],
+   "titel": "Association of Alcohol Consumption with Risk of Pancreatic Cancer: A Systematic Review and Dose-Response Meta‑Analysis of Prospective Cohort Studies.",
+   "quelle": "Li et al., Nutr Cancer 2027 · PMID 42801473",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42801473/",
+   "ki": false,
+   "quelleTyp": "pubmed"
+  },
+  {
+   "id": "pm42700536",
+   "typ": "studie",
+   "status": "RCT · Clinics (Sao Paulo)",
+   "datum": "2026-09",
+   "bereich": [
+    "hpb",
+    "periop",
+    "mic"
+   ],
+   "titel": "Präemptives Nalbuphin in Kombination mit subkostalem Transversus-abdominis-Plane-Block zur multimodalen Analgesie bei laparoskopischer Leberresektion: eine randomisierte kontrollierte Studie zur multimodalen Analgesie bei laparoskopischer Hepatektomie",
+   "quelle": "He et al., Clinics (Sao Paulo) 2026 · PMID 42700536",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42700536/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Preemptive nalbuphine combined with subcostal transversus abdominis plane block for multimodal analgesia in laparoscopic liver resection: a randomized controlled trial of multimodal analgesia for laparoscopic hepatectomy.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42679488",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clinics (Sao Paulo)",
+   "datum": "2026-09",
+   "bereich": [
+    "hpb",
+    "periop"
+   ],
+   "titel": "Wirksamkeit der Glutaminsupplementation bei postoperativen Patienten nach Leberchirurgie: eine systematische Übersichtsarbeit und Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "Meng et al., Clinics (Sao Paulo) 2026 · PMID 42679488",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42679488/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy of glutamine supplementation in postoperative patients undergoing hepatic surgery: a systematic review and meta-analysis of randomized controlled trials.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43206882",
+   "typ": "studie",
+   "status": "RCT · BMC Surg",
+   "datum": "2026-09",
+   "bereich": [
+    "hernie",
+    "mic"
+   ],
+   "titel": "Resorbierbare Tacker-Fixierung versus keine Fixierung bei der totalen extraperitonealen Leistenhernienreparatur: eine prospektive randomisierte Studie zu postoperativen Schmerzen und Lebensqualität.",
+   "quelle": "Dinçer et al., BMC Surg 2026 · PMID 43206882",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43206882/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Absorbable tacker fixation versus non-fixation in totally extraperitoneal inguinal hernia repair: a prospective randomized study on postoperative pain and quality of life.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43188112",
+   "typ": "studie",
+   "status": "RCT · BMC Pediatr",
+   "datum": "2026-09",
+   "bereich": [
+    "periop",
+    "mic"
+   ],
+   "titel": "Vergleich eines pH-angepassten intranasalen Midazolam-Sprays mit der Off-Label-intranasalen Anwendung von Midazolam-Injektionslösung als präoperative Sedierung bei pädiatrischen Patienten mit Leistenhernien-OP: eine randomisierte klinische Studie.",
+   "quelle": "Jafari et al., BMC Pediatr 2026 · PMID 43188112",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass das Spray mit optimiertem pH-Wert ähnliche sedierende Wirkung wie die injizierbare Form bietet, dabei aber besser verträglich ist. Die pH-angepasste Spray-Formulierung sei eine vielversprechende Alternative, die in multizentrischen Studien weiter untersucht werden sollte.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43188112/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparison of a pH-adjusted intranasal midazolam spray with off-label intranasal use of midazolam injection as preoperative sedation among pediatric patients undergoing inguinal hernia surgery: a randomized clinical trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43181845",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Womens Health",
+   "datum": "2026-09",
+   "bereich": [
+    "adipo"
+   ],
+   "titel": "Der Effekt der bariatrischen Chirurgie auf die ovarielle Reserve bei adipösen Frauen: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Tong et al., BMC Womens Health 2026 · PMID 43181845",
+   "kurz": "Fazit der Autoren: Die bariatrische Chirurgie ist bei Frauen mit schwerer Adipositas mit einer signifikanten Abnahme der AMH-Spiegel verbunden. Weitere prospektive longitudinale Studien, einschließlich großer randomisierter kontrollierter Studien, sind nötig, um diese Ergebnisse zu bestätigen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43181845/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The effect of bariatric surgery on ovarian reserve function in obese women: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43206994",
+   "typ": "studie",
+   "status": "Meta-Analyse · World J Surg Oncol",
+   "datum": "2026-09",
+   "bereich": [
+    "endokrin"
+   ],
+   "titel": "Diagnostische Genauigkeit der Droplet-Digital-PCR zum Nachweis von BRAF-Mutationen in Schilddrüsenproben: eine systematische Übersichtsarbeit und Metaanalyse.",
+   "quelle": "Yarahmadi et al., World J Surg Oncol 2026 · PMID 43206994",
+   "kurz": "Fazit der Autoren: Die Droplet-Digital-PCR zeigt eine hohe gepoolte Spezifität, aber eine moderate und heterogene Sensitivität für den BRAF-Nachweis über verschiedene Schilddrüsenproben. Dies spricht für eine mögliche ergänzende Rolle zur Bestätigung (Rule-in) in ausgewählten klinischen oder zytologisch unklaren Situationen. Negative Ergebnisse schließen eine Malignität jedoch nicht aus und müssen zusammen mit zytologischen, sonographischen und klinischen Befunden interpretiert werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43206994/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Diagnostic accuracy of droplet digital PCR for BRAF mutation detection in thyroid specimens: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42971900",
+   "typ": "studie",
+   "status": "RCT · Surgery",
+   "datum": "2026-09",
+   "bereich": [
+    "endokrin"
+   ],
+   "titel": "Rezidiv und Überwachungsintensität nach prophylaktischer zentraler Halsdissektion beim papillären Schilddrüsenkarzinom: Langzeit-Nachbeobachtung einer randomisierten Studie",
+   "quelle": "Finn et al., Surgery 2027 · PMID 42971900",
+   "kurz": "Fazit der Autoren: Bei Patienten mit klinisch lymphknotennegativem papillärem Schilddrüsenkarzinom ist es unwahrscheinlich, dass die prophylaktische zentrale Halsdissektion im Vergleich zur totalen Thyreoidektomie allein das Rezidivrisiko oder den Bedarf an postoperativer Nachsorge relevant senkt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42971900/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Recurrence and surveillance intensity after prophylactic central neck dissection for papillary thyroid carcinoma: Long-term follow-up of a randomized trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43194038",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Surg",
+   "datum": "2026-09",
+   "bereich": [
+    "notfall",
+    "mic"
+   ],
+   "titel": "Vergleichende Wirksamkeit von Stumpfverschlussverfahren bei der laparoskopischen Appendektomie: systematische Übersichtsarbeit und Netzwerk-Metaanalyse randomisierter kontrollierter Studien mit CINeMA-Bewertung",
+   "quelle": "Cunningham et al., BMC Surg 2026 · PMID 43194038",
+   "kurz": "Fazit der Autoren: Überwiegend sehr gering gesicherte Evidenz deutet darauf hin, dass Hem-o-lok-Clips die Operationszeit im Vergleich zur Endoloop-Ligatur verkürzen können. Die verfügbare Evidenz reicht jedoch nicht aus, um die Überlegenheit einer einzelnen Stumpfverschlusstechnik hinsichtlich postoperativer Komplikationen, Krankenhausaufenthalt oder Kosten zu belegen. Erhebliche Heterogenität, Ungenauigkeit und Inkonsistenz in einigen Analysen schränken die Verlässlichkeit der Schätzwerte ein und lassen keine eindeutigen klinischen Empfehlungen zu.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43194038/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative effectiveness of stump closure methods during laparoscopic appendectomy: a systematic review and network meta-analysis of randomized controlled trials with CINeMA assessment.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43188019",
+   "typ": "studie",
+   "status": "RCT · BMC Anesthesiol",
+   "datum": "2026-09",
+   "bereich": [
+    "prokto",
+    "periop"
+   ],
+   "titel": "Vergleich eines rektalen Diclofenac-Suppositoriums mit injizierbarem Tramadol zur postoperativen Schmerztherapie bei der Fistelchirurgie (Fistula in ano) bei Erwachsenen: eine randomisierte kontrollierte Studie.",
+   "quelle": "Reji et al., BMC Anesthesiol 2026 · PMID 43188019",
+   "kurz": "Fazit der Autoren: Rektales Diclofenac bietet laut den Autoren in der mittleren Phase eine bessere Analgesie und eine bessere Verträglichkeit als intramuskuläres Tramadol bei der Fistelchirurgie. Die Autoren sehen darin einen wirksamen Baustein der multimodalen postoperativen Analgesie.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43188019/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparison of rectal diclofenac suppository with injectable tramadol for postoperative pain management in adult fistula-in-ano surgery: a randomized controlled trial.",
    "pruefung": 2,
    "kurzTyp": "fazit"
   },
@@ -1349,6 +1945,44 @@
    "pruefung": 2
   },
   {
+   "id": "pm42667933",
+   "typ": "studie",
+   "status": "Meta-Analyse · Endoscopy",
+   "datum": "2026-08",
+   "bereich": [
+    "hpb"
+   ],
+   "titel": "Typen selbstexpandierender Metallstents zur palliativen Drainage einer nicht resezierbaren extrahepatischen malignen Gallenwegsobstruktion: eine Netzwerk-Metaanalyse randomisierter kontrollierter Studien.",
+   "quelle": "Simadibrata et al., Endoscopy 2027 · PMID 42667933",
+   "kurz": "Fazit der Autoren: Es gab keine Unterschiede bei rezidivierender Gallenwegsobstruktion, Gesamtüberleben oder unerwünschten Ereignissen außer der akuten Cholezystitis zwischen den Stenttypen, wobei jeder Typ Vor- und Nachteile hat. Vollständig bedeckte Stents waren mit einem höheren Risiko für akute Cholezystitis assoziiert, weshalb eine sorgfältige Patientenauswahl, insbesondere hinsichtlich des Gallenblasenstatus, notwendig ist.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42667933/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Types of self-expandable metal stents for palliative drainage of unresectable extrahepatic malignant biliary obstruction: a network meta-analysis of randomized controlled trials.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42648707",
+   "typ": "studie",
+   "status": "Meta-Analyse · Endoscopy",
+   "datum": "2026-08",
+   "bereich": [
+    "hpb"
+   ],
+   "titel": "Einfluss der endoskopischen Sonographie auf das Staging des Cholangiokarzinoms: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Sabrie et al., Endoscopy 2027 · PMID 42648707",
+   "kurz": "Untersucht wurde, welchen Einfluss die endoskopische Sonographie mit Gewebeentnahme (EUS-TA) auf das Staging von Cholangiokarzinomen hat, bei denen eine Resektion oder Lebertransplantation infrage kommt. Eingeschlossen wurden 9 Studien mit 831 Patienten. Aufgrund der EUS-Befunde wurden insgesamt 10 % der Patienten (95 %-KI 6 %-18 %) von einer kurativ intendierten Operation ausgeschlossen. Der gepoolte zusätzliche Nutzen der EUS gegenüber der Schnittbildgebung betrug insgesamt 3 % (95 %-KI 1 %-10 %).",
+   "praxis": "Die EUS kann das Staging des Cholangiokarzinoms beeinflussen und Behandlungsentscheidungen unterstützen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42648707/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Impact of endoscopic ultrasound in cholangiocarcinoma staging: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm43086735",
    "typ": "studie",
    "status": "Meta-Analyse · BMC Cancer",
@@ -1602,6 +2236,103 @@
    "originaltitel": "Clinicopathological and prognostic value of DLL4 expression in gastric cancer: A systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42053954",
+   "typ": "studie",
+   "status": "Meta-Analyse · Updates Surg",
+   "datum": "2026-04",
+   "bereich": [
+    "hernie",
+    "mic",
+    "notfall"
+   ],
+   "titel": "Management von Leisten- und Schenkelhernien bei Frauen: Metaanalyse aktueller Behandlungspraxis und Übersicht internationaler Leitlinien",
+   "quelle": "Huber et al., Updates Surg 2026 · PMID 42053954",
+   "kurz": "Fazit der Autoren: Eine Watch-and-wait-Strategie wurde bei Frauen nicht untersucht, sodass die tatsächliche Inkarzerationsrate bei nicht operierten Frauen unklar bleibt. Notfallchirurgie bei inkarzerierten Hernien ist jedoch mit einer erheblichen Mortalität verbunden. Die Autoren empfehlen die minimalinvasive Chirurgie als bevorzugte Technik für elektive und Notfalleingriffe anstelle eines anterioren Zugangs.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42053954/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Management of inguinal and femoral hernias in women: meta analysis of current practices and review of international guidelines.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm41864541",
+   "typ": "studie",
+   "status": "Meta-Analyse · Ann Hepatol",
+   "datum": "2026-03",
+   "bereich": [
+    "hpb"
+   ],
+   "titel": "Assoziation nichtselektiver β-Blocker mit der Entstehung eines hepatozellulären Karzinoms bei Leberzirrhose: eine Metaanalyse.",
+   "quelle": "Xu et al., Ann Hepatol 2026 · PMID 41864541",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass NSBBs eine Rolle bei der Verhinderung des HCC bei Patienten mit Leberzirrhose spielen können. Künftige Forschung sollte sich auf Risikostratifizierung und Überwachungsprotokolle konzentrieren, um die personalisierte Prävention voranzubringen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41864541/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association of nonselective β blockers with the development of hepatocellular carcinoma in liver cirrhosis: a meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm41533766",
+   "typ": "studie",
+   "status": "Meta-Analyse · Nutr Rev",
+   "datum": "2026-01",
+   "bereich": [
+    "kolo"
+   ],
+   "titel": "Konsum ultraverarbeiteter Lebensmittel und Darmkrebsrisiko: systematische Übersichtsarbeit und zweistufige Mediationsmetaanalyse",
+   "quelle": "Akkapelli et al., Nutr Rev 2027 · PMID 41533766",
+   "kurz": "Fazit der Autoren: Ein höherer UPF-Konsum ist mit moderat erhöhten Risiken für IBD und CRC verbunden. Der indirekte Effekt über IBD erscheint jedoch begrenzt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41533766/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Ultra-Processed Food Consumption and Colorectal Cancer Risk: a Systematic Review and 2-Stage Mediation Meta-Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm41384483",
+   "typ": "studie",
+   "status": "Meta-Analyse · Nutr Rev",
+   "datum": "2025-12",
+   "bereich": [
+    "kolo",
+    "periop"
+   ],
+   "titel": "Effekte einer präoperativen Immunonutrition auf postoperative Komplikationen bei Patienten mit kolorektaler Krebsresektion: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Orellana-Jaen et al., Nutr Rev 2027 · PMID 41384483",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass sich bei Patienten mit Kolorektalkarzinom-Resektion signifikante Reduktionen leichter infektiöser Komplikationen zeigten. Methodische Variabilität und die geringe Zahl an Studien erschwerten jedoch klare Schlussfolgerungen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41384483/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of Preoperative Immunonutrition on Postoperative Complications in Patients Undergoing Colorectal Cancer Resection: A Systematic Review and Meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm40689834",
+   "typ": "studie",
+   "status": "RCT · J Clin Gastroenterol",
+   "datum": "2025-07",
+   "bereich": [
+    "kolo"
+   ],
+   "titel": "Fäkale immunchemische Tests zur Darmkrebsvorsorge: Postalisches Anschreiben übertrifft Erinnerung in der Klinik, wobei Telefonanrufe die wirksamste Erinnerungsstrategie sind",
+   "quelle": "Malani et al., J Clin Gastroenterol 2027 · PMID 40689834",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/40689834/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Fecal Immunochemical Tests for Colorectal Cancer Screening: Mailed Outreach Outperforms In-Clinic Outreach With Phone Calls Being the Most Effective Reminder Strategy.",
+   "pruefung": 2
   }
  ]
 }
