@@ -1,69 +1,167 @@
 {
  "version": 1,
- "generated": "2026-12-21T10:58:30.319Z",
+ "generated": "2026-12-22T10:33:12.185Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-21T10:53:16.975Z",
+  "lauf": "2026-12-22T10:30:07.021Z",
   "ki": "Claude",
-  "versucht": 40,
-  "kurzOk": 31,
-  "irrelevant": 3,
-  "nachgeholt": 0,
+  "versucht": 19,
+  "kurzOk": 17,
+  "irrelevant": 0,
+  "nachgeholt": 1,
   "gruende": {
-   "Zahl nicht in der Quelle": 16,
-   "Gegenprüfung: nicht belegt": 147,
-   "nichts eindeutig belegt – nur Titel": 5,
-   "zu lang": 15,
-   "Gegenprüfung nicht möglich": 1,
-   "Empfehlung, die nicht in der Quelle steht": 1
+   "zu lang": 6,
+   "Gegenprüfung: nicht belegt": 55,
+   "nichts eindeutig belegt – nur Titel": 2,
+   "Zahl nicht in der Quelle": 3,
+   "Gegenprüfung nicht möglich": 2,
+   "Einordnung verworfen": 1
   },
   "beispiele": [
    {
-    "pmid": "40689834",
+    "pmid": "42767841",
     "nichtBelegt": [
-     "Es handelt sich um eine prospektive Kohortenstudie zur Qualitätsverbesserung mit randomisierter Zuordnung der Erinnerungsgruppen; 1600 Patienten erhielten den FIT per Post, 1769 Patienten in der Klinik. (Zahl nicht in der Quelle: 1600)",
-     "Es handelt sich um eine prospektive Kohortenstudie zur Qualitätsverbesserung mit randomisierter Zuordnung der Erinnerungsgruppen; 1600 Patienten erhielten den FIT per Post, 1769 Patienten in der Klinik.",
-     "Die Rücklaufrate (36%) und die Rate der auswertbaren Ergebnisse (34%) waren beim postalischen FIT signifikant höher als beim FIT in der Klinik (Rücklauf 28%, Ergebnisse 24%; jeweils P <0,0001)."
+     "Die Arbeit untersucht, wie häufig eine prophylaktische totale Gastrektomie (PTG) bei Personen mit einer keimbahnbedingten CDH1-Pathogenvariante durchgeführt wurde und wie sich dies über die Zeit entwickelt hat.",
+     "Im postoperativen PTG-Präparat wurde ein fortgeschrittenes diffuses Magenkarzinom (>pT1a) bei 1,1 % und ein Befund ≤pT1a bei 79 % nachgewiesen.",
+     "Der gepoolte Anteil der PTG sank von 83,2 % (2001-2010) über 71,0 % (2011-2020) auf 67,5 % (2021-2025), wobei der Trend statistisch nicht signifikant war (p=0,12)."
     ]
    },
    {
-    "pmid": "42700536",
+    "pmid": "43212474",
     "nichtBelegt": [
-     "Die Studie untersucht, ob die Kombination aus präemptivem Nalbuphin und subkostalem TAPB die postoperative Schmerzkontrolle bei laparoskopischer Leberresektion verbessert.",
-     "In der Gruppe Nalbuphin + TAPB waren die NRS-Schmerzwerte zu den postoperativen Zeitpunkten signifikant niedriger als in den beiden anderen Gruppen, die BCS-Werte signifikant höher (jeweils p < 0,05).",
-     "Während Intubation, Hautschnitt und sofort nach Extubation waren MAP und HR in den Gruppen Nalbuphin + TAPB und TAPB signifikant niedriger als in der Kontrollgruppe."
-    ]
-   },
-   {
-    "pmid": "42679488",
-    "nichtBelegt": [
-     "Die Wirksamkeit und Sicherheit der Glutaminsupplementation bei Patienten nach Leberchirurgie gilt als umstritten.",
-     "In der Glutamingruppe waren Immunparameter (IgA, IgM, CD3, CD4, CD4/CD8) höher und Entzündungsmarker (CRP, TNF-α, IL-1, IL-6, IL-8) niedriger als in der Kontrollgruppe.",
-     "Leberwerte ALT und AST sanken, CHE stieg, und Serumproteine (ALB, PA, TP) waren erhöht."
-    ]
-   },
-   {
-    "pmid": "43206882",
-    "nichtBelegt": [
-     "Langfristige Schmerzwerte und die EuraHS-Lebensqualität unterschieden sich nicht; Hämatome/Seromen hingen nicht vom Tackereinsatz ab, wohl aber von der Defektgröße.",
-     "Ein Rezidiv trat in einer Patientin der Gruppe ohne Fixierung auf, ohne statistische Signifikanz.",
-     "Die Autoren halten eine selektive statt routinemäßiger Fixierung für erwägenswert, betonen aber, dass Ergebnisse zu seltenen Ereignissen wie Rezidiven wegen der kleinen Fallzahl nur vorsichtig zu interpretieren sind und größere Studien zur Bestätigung der langfristigen Sicherheit nötig sind."
-    ]
-   },
-   {
-    "pmid": "43170593",
-    "nichtBelegt": [
-     "Der Effekt schien bei einem BMI von mindestens 40 kg/m² ähnlich zu sein, doch dieser explorative Subgruppenbefund muss in ausreichend großen Studien bestätigt werden. (Empfehlung, die nicht in der Quelle steht)"
+     "Die Autoren werteten eine systematische Literaturrecherche mit Metaanalyse aus, eingeschlossen wurden 25 Studien mit 12.850 Teilnehmenden. (Zahl nicht in der Quelle: 25)",
+     "Die gepoolte Mortalitäts-AUC betrug 0,796 bei großer Unsicherheit zwischen den Studien, die Vergleiche zur Mortalität waren spärlich.",
+     "Die Trennschärfe des SII hing von der Schweregrad-Definition ab und war heterogen."
     ]
    }
   ],
-  "zweiterVersuch": 33,
-  "nurFazit": 21
+  "zweiterVersuch": 15,
+  "aenderungOk": 10,
+  "nurFazit": 6
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43222495",
+   "typ": "studie",
+   "status": "RCT · Dis Esophagus",
+   "datum": "2026-12",
+   "bereich": [
+    "oeso",
+    "periop",
+    "mic"
+   ],
+   "titel": "Indocyanin-Grün-Fluoreszenzangiographie ist mit einer geringeren Anastomoseninsuffizienz nach minimalinvasiver Ösophagektomie assoziiert: Ergebnisse einer randomisierten kontrollierten Studie der Phase II.",
+   "quelle": "Kamatham et al., Dis Esophagus 2026 · PMID 43222495",
+   "kurz": "Untersucht wurde, ob eine Indocyanin-Grün-Fluoreszenzangiographie zur objektiven Beurteilung der Perfusion die Anastomoseninsuffizienz nach minimalinvasiver Ösophagektomie senkt. Es handelt sich um eine monozentrische randomisierte kontrollierte Studie der Phase II mit 80 Patienten (40 pro Gruppe). Anastomoseninsuffizienzen traten in 2/40 (5,0%) der ICG-Gruppe und 7/40 (17,5%) der Kontrollgruppe auf (OR 0,25; 95%-KI 0,05-1,28). Das 95%-Konfidenzintervall war weit und schloss den Wert 1 ein. Die Krankenhausverweildauer und die Operationsdauer unterschieden sich nicht signifikant, und es traten keine ICG-bezogenen unerwünschten Ereignisse auf.",
+   "praxis": "Die ICG-Fluoreszenzangiographie war in dieser Studie mit einer niedrigeren Rate an Anastomoseninsuffizienzen assoziiert, überwiegend vom ECCG-Typ I, ohne Verlängerung der Operationszeit und mit gutem Sicherheitsprofil. Die Autoren betonen, dass die Schätzwerte aus dieser Phase-II-Studie in ausreichend gepowerten randomisierten Studien bestätigt werden müssen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222495/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Indocyanine green fluorescence angiography is associated with reduced anastomotic leakage after minimally invasive esophagectomy: results of a phase II randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Studie stützt den Einsatz der ICG-Fluoreszenzangiographie zur Perfusionsbeurteilung bei der minimalinvasiven Ösophagektomie als möglicherweise vorteilhaft, muss aber durch größere Studien bestätigt werden."
+  },
+  {
+   "id": "pm42767841",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Med Genet",
+   "datum": "2026-12",
+   "bereich": [
+    "oeso"
+   ],
+   "titel": "Prophylaktische totale Gastrektomie bei Keimbahnträgern mit CDH1-Mutation: Ergebnisse aus 25 Jahren einer systematischen Übersichtsarbeit und Metaanalyse",
+   "quelle": "Corso et al., J Med Genet 2026 · PMID 42767841",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42767841/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Prophylactic total gastrectomy in germline CDH1 carriers: results across 25 years from a systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43166426",
+   "typ": "studie",
+   "status": "RCT · Patient Educ Couns",
+   "datum": "2026-12",
+   "bereich": [
+    "kolo"
+   ],
+   "titel": "Einfluss quantitativer Informationen in einer Entscheidungshilfe zur Darmkrebsvorsorge auf die informierte Entscheidungsfindung: Eine randomisierte kontrollierte Studie",
+   "quelle": "Rager et al., Patient Educ Couns 2027 · PMID 43166426",
+   "kurz": "Es wurde untersucht, ob quantitative Informationen (numerische Risiko- und Nutzenangaben mit Icon-Arrays) in einer Entscheidungshilfe zur Darmkrebsvorsorge Wissen, Übereinstimmung zwischen Vorsorgepräferenz und Vorsorgeverhalten sowie die informierte Übereinstimmung verbessern, verglichen mit einer Entscheidungshilfe mit rein verbalen Informationen. Es handelte sich um eine randomisierte kontrollierte Studie mit 728 Teilnehmenden (364 pro Gruppe) an 24 Hausarztpraxen in Zentral-Indiana. 688 Teilnehmende (344 pro Gruppe) sahen eine Entscheidungshilfe. Es gab keinen signifikanten Unterschied zwischen den Gruppen beim ausreichenden Wissen (84,0 % vs. 85,0 %, p = 0,71) oder bei der Verbesserung der Wissenswerte (mittlerer Anstieg: 3,6 vs. 3,9 richtige Antworten, p = 0,11). Auch die Übereinstimmung und die informierte Übereinstimmung unterschieden sich nicht zwischen den Gruppen.",
+   "praxis": "Quantitative Informationen in einer Entscheidungshilfe zur Darmkrebsvorsorge verbesserten weder das Wissen noch die Übereinstimmung oder die informierte Übereinstimmung. Die Autoren empfehlen, die routinemäßige Aufnahme quantitativer Informationen in solche Entscheidungshilfen zu überdenken.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166426/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Impact of quantitative information in a colorectal cancer screening decision aid on informed decision making: A randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Autoren legen nahe, dass die routinemäßige Aufnahme quantitativer Informationen in Entscheidungshilfen zur Darmkrebsvorsorge überdacht werden sollte."
+  },
+  {
+   "id": "pm43199208",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Zhonghua Nei Ke Za Zhi",
+   "datum": "2026-12",
+   "bereich": [
+    "hpb"
+   ],
+   "titel": "Management-Standards und Qualitätskontrollindex für die klinische Anwendung von Ablationstechniken bei der Behandlung von Leberkrebs (Ausgabe 2026)",
+   "quelle": "National Center for Healthcare Quality Management in Comprehensive Interventional Radiology et al., Zhonghua Nei Ke Za Zhi 2026 · PMID 43199208",
+   "kurz": "Das Abstract nennt keine Fragestellung im engeren Sinn, kein Studiendesign und keine Fallzahl. Es beschreibt die Erstellung einer Leitlinie zur Qualitätskontrolle der Ablationstherapie bei Leberkrebs.",
+   "praxis": "Ablationstechniken sind eine wichtige Behandlungsmethode bei Leberkrebs; hohe Qualität der Ablation ist entscheidend für die Wirksamkeit. Die Leitlinie soll die standardisierte Anwendung in der klinischen Praxis fördern und die Gesamtwirksamkeit bei Patienten mit Leberkrebs verbessern.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43199208/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "[Management standards and quality control index for the clinical application of ablation techniques in the treatment of liver cancer (2026 edition)].",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43197706",
+   "typ": "studie",
+   "status": "Meta-Analyse · Nurs Open",
+   "datum": "2026-12",
+   "bereich": [
+    "periop"
+   ],
+   "titel": "Faktoren im Zusammenhang mit postoperativen Infektionen und Wundkomplikationen bei Patienten mit rheumatoider Arthritis: Eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Baek et al., Nurs Open 2026 · PMID 43197706",
+   "kurz": "Fazit der Autoren: Postoperative Infektionen und Wundkomplikationen bei Patienten mit rheumatoider Arthritis sind multifaktoriell bedingt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43197706/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Factors Associated With Postoperative Infections and Wound Complications in Patients With Rheumatoid Arthritis: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit unterstützt laut Abstract eine breitere präoperative Beurteilung dieser Patienten über die medikamentöse Exposition hinaus, wobei die Evidenz nur vorsichtig zu interpretieren ist.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43181562",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Robot Surg",
+   "datum": "2026-12",
+   "bereich": [
+    "kolo",
+    "mic"
+   ],
+   "titel": "Single-Port- versus Multi-Port-robotische kolorektale Chirurgie: systematische Übersichtsarbeit und Metaanalyse kurzfristiger perioperativer und pathologischer Ergebnisse",
+   "quelle": "Tawadros et al., J Robot Surg 2026 · PMID 43181562",
+   "kurz": "Es wird verglichen, ob sich die Single-Port- und die Multi-Port-Robotik in der kolorektalen Chirurgie kurzfristig perioperativ und pathologisch unterscheiden, da dies bisher unklar ist. Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse vergleichender Studien bei Erwachsenen. Elf Berichte, die zehn unabhängige Kohorten darstellen, wurden eingeschlossen. Für die Gesamtrate postoperativer Komplikationen zeigten sich anatomie-spezifisch unpräzise Schätzungen (Kolon: RR 0,48; 95%-KI 0,17 bis 1,30; Rektum: RR 0,85; 95%-KI 0,45 bis 1,58). Die Operationszeit (MD -25,5 min; 95%-KI -52,4 bis 1,5) und die Krankenhausverweildauer (MD -0,6 Tage; 95%-KI -1,5 bis 0,2) zeigten eine hohe Heterogenität.",
+   "praxis": "Die Evidenz niedriger bis sehr niedriger Sicherheit zeigt keine statistisch signifikanten Unterschiede bei kurzfristigen Ergebnissen zwischen Single-Port- und Multi-Port-robotischer kolorektaler Chirurgie. Dieser fehlende statistische Nachweis ist wahrscheinlich durch kleine Stichproben und hohe Heterogenität bedingt und darf nicht als eindeutiger Beweis klinischer Gleichwertigkeit missverstanden werden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43181562/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Single-port versus multi-port robotic colorectal surgery: a systematic review and meta-analysis of short-term perioperative and pathological outcomes.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
   {
    "id": "pm43188849",
    "typ": "studie",
@@ -579,6 +677,88 @@
    "quelleTyp": "pubmed",
    "originaltitel": "The role of various probiotics during colorectal cancer treatment: a systematic review and network meta-analysis.",
    "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43110143",
+   "typ": "studie",
+   "status": "RCT · Radiother Oncol",
+   "datum": "2026-11",
+   "bereich": [
+    "kolo",
+    "prokto"
+   ],
+   "titel": "Qualitätskontrolle der Strahlentherapie und deren Einfluss auf lokoregionäre Rezidive bei Patienten mit Rektumkarzinom, die in der RAPIDO-Studie mit TNT oder Radiochemotherapie behandelt wurden.",
+   "quelle": "Tanaka et al., Radiother Oncol 2027 · PMID 43110143",
+   "kurz": "Es wurde untersucht, wie es um die Qualität der Strahlentherapie in der RAPIDO-Studie stand und ob sich Strahlentherapie-Faktoren auf die lokoregionäre Rezidivrate auswirkten. Die Studie umfasste 920 Patienten mit lokal fortgeschrittenem Rektumkarzinom mit hohem Risiko, die Total neoadjuvante Therapie (TNT) oder Radiochemotherapie (RCT) erhielten, gefolgt von einer Operation. Die Qualität der Strahlentherapie war zwischen beiden Armen vergleichbar. Ein nicht abgegrenztes CTV war in beiden Armen mit lokoregionären Rezidiven assoziiert. Keiner der untersuchten Faktoren erklärte den Unterschied der lokoregionären Rezidivrate zwischen den Armen, und die meisten Rezidive traten im Bestrahlungsfeld auf.",
+   "praxis": "Die untersuchten Strahlentherapie-Faktoren erklärten die erhöhte Rate lokoregionärer Rezidive im TNT-Arm nicht.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43110143/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Radiotherapy quality control and the impact on locoregional recurrences in patients with rectal cancer treated with TNT or chemoradiotherapy in the RAPIDO trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43070035",
+   "typ": "studie",
+   "status": "RCT · J Evid Based Med",
+   "datum": "2026-11",
+   "bereich": [
+    "periop",
+    "notfall"
+   ],
+   "titel": "Elektroakupunktur bei postoperativem Ileus nach offener dorsaler Lumbalchirurgie: Eine multizentrische randomisierte kontrollierte Studie",
+   "quelle": "Ding et al., J Evid Based Med 2026 · PMID 43070035",
+   "kurz": "Untersucht wird, ob Elektroakupunktur (EA) bei Patienten nach offener dorsaler Lumbalchirurgie einen postoperativen Ileus (POI) verhindern kann. Es handelt sich um eine multizentrische randomisierte kontrollierte Studie an 4 Krankenhäusern in China mit 1:1-Randomisierung in eine EA-Gruppe und eine Scheinakupunktur-Gruppe (SA); in die Auswertung (full analysis set) gingen 497 Teilnehmer ein. In der EA-Gruppe setzten Blähungen (erster Windabgang) und Stuhlgang früher ein als in der SA-Gruppe (Blähungen: Median 18,04 h vs. 22,11 h, Differenz -3,64 h; Stuhlgang: 42,18 h vs. 45,87 h, Differenz -4,53 h; jeweils p < 0,001). Auch die Kosterholung war in der EA-Gruppe schneller, und gastrointestinale Nebenwirkungen wie Übelkeit/Erbrechen, Bauchschmerzen, Blähungsbauch sowie Wundschmerzen traten seltener auf (alle p < 0,05).",
+   "praxis": "Die Autoren schließen, dass EA die Zeit bis zur gastrointestinalen Erholung verkürzt und die Häufigkeit postoperativer gastrointestinaler Nebenwirkungen bei Patienten nach Lumbalchirurgie reduziert.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43070035/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Electroacupuncture for Postoperative Ileus Following Open Posterior Lumbar Surgery: A Multicenter Randomized Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43103490",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clin Nutr ESPEN",
+   "datum": "2026-11",
+   "bereich": [
+    "oeso",
+    "mic"
+   ],
+   "titel": "Cut-and-push-Entfernung perkutaner endoskopischer Gastrostomie-Sonden bei Kindern: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Hogerwerf et al., Clin Nutr ESPEN 2026 · PMID 43103490",
+   "kurz": "Die Arbeit untersucht Wirksamkeit und Sicherheit der Cut-and-push-Methode zur Entfernung perkutaner endoskopischer Gastrostomie-Sonden bei Kindern, ohne Narkose. Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse von fünf Studien mit insgesamt 392 Kindern. Die gepoolte Versagensrate lag bei 5% (95%-KI: 1-18%), die Komplikationsrate bei 7% (95%-KI: 2-22%), jeweils bei sehr geringer Evidenzsicherheit und hoher Heterogenität. Zu den schweren Komplikationen zählten Perforationen von Ösophagus, Magen und Duodenum (n = 4), eine tracheoösophageale Fistel (n = 1), Ösophagusstenosen (n = 4) und ein Todesfall (n = 1).",
+   "praxis": "Die Cut-and-push-Methode zeigt bei Kindern variable Versagens- und Komplikationsraten, wobei auch schwere Komplikationen berichtet wurden und die Evidenzsicherheit sehr gering ist. Die Autoren halten eine sorgfältige Patientenauswahl, eine verbesserte Risikostratifizierung und ein standardisiertes radiologisches Follow-up bei röntgendichten Bumpern für erwägenswert, bis robustere Evidenz vorliegt.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103490/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Cut-and-push removal of percutaneous endoscopic gastrostomy tubes in children: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit legt nahe, bei der Cut-and-push-Methode bei Kindern sorgfältig auszuwählen und radiologisch nachzukontrollieren, bis belastbarere Daten vorliegen."
+  },
+  {
+   "id": "pm43025549",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clin Nutr ESPEN",
+   "datum": "2026-11",
+   "bereich": [
+    "kolo",
+    "periop"
+   ],
+   "titel": "Effekt der präoperativen Kohlenhydratbeladung auf metabolische, entzündliche und klinische Erholungsergebnisse in der Kolorektalchirurgie: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Alzaghateet et al., Clin Nutr ESPEN 2026 · PMID 43025549",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die Kohlenhydratbeladung mit niedrigerem postoperativem CRP und kürzerer Krankenhausverweildauer assoziiert war. Wegen erheblicher Heterogenität und fehlender signifikanter Unterschiede bei einigen Ergebnissen raten sie zu vorsichtiger Interpretation; weitere randomisierte Studien seien nötig, um die Befunde zu bestätigen und die Mechanismen zu klären.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43025549/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of preoperative carbohydrate loading on metabolic, inflammatory, and clinical recovery outcomes in colorectal surgery: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt den Einsatz der präoperativen Kohlenhydratbeladung im Rahmen von ERAS-Protokollen bei elektiver Kolorektalchirurgie, wobei die Autoren die Befunde wegen der Heterogenität nur vorsichtig bewerten.",
    "kurzTyp": "fazit"
   },
   {
@@ -1213,6 +1393,47 @@
    "kurzTyp": "fazit"
   },
   {
+   "id": "pm42900776",
+   "typ": "studie",
+   "status": "RCT · Diabetes Care",
+   "datum": "2026-10",
+   "bereich": [
+    "adipo",
+    "endokrin"
+   ],
+   "titel": "Prädiktoren für Remission und Rückfall des Typ-2-Diabetes nach metabolisch-bariatrischer Chirurgie oder medizinisch-lebensstilbezogener Therapie in der ARMMS-T2D-Studie",
+   "quelle": "Simonson et al., Diabetes Care 2027 · PMID 42900776",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die Ausgangsmerkmale, die Remission und späteren Rückfall vorhersagen, bei der individualisierten Auswahl der Diabetes-Behandlung helfen sollten.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42900776/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Predictors of Type 2 Diabetes Remission and Relapse After Metabolic-Bariatric Surgery or Medical-Lifestyle Therapy in the ARMMS-T2D Study.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt, dass Diabetesdauer, Insulinbedarf und Gewichtsverlauf nach einem Jahr Hinweise auf die Wahrscheinlichkeit einer Remission geben können, was bei der Therapieauswahl berücksichtigt werden könnte.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42913857",
+   "typ": "studie",
+   "status": "RCT · J Stomatol Oral Maxillofac Surg",
+   "datum": "2026-10",
+   "bereich": [
+    "periop",
+    "mic"
+   ],
+   "titel": "Sicherheit und Wirksamkeit von adjuvanter prophylaktischer Gabe von Nitroimidazolen bei der Resektion intraoraler Tumoren mit niedrigem Risiko: eine randomisierte kontrollierte Studie",
+   "quelle": "Ju et al., J Stomatol Oral Maxillofac Surg 2026 · PMID 42913857",
+   "kurz": "Verglichen wurden Metronidazol, Tinidazol und Ornidazol als adjuvante Prophylaxe zur Verhinderung von Operationswundinfektionen nach intraoraler Tumorresektion mit niedrigem Risiko, jeweils zusätzlich zu einer perioperativen Cefazolin-Prophylaxe, gegenüber einer Kontrollgruppe mit Cephalosporin allein. Es handelte sich um eine prospektive, randomisierte, einfach verblindete, monozentrische explorative Studie mit 160 randomisierten Erwachsenen. In der Analyse wurden 157 Patienten berücksichtigt, von denen 146 (93,0 %) die 30-tägige Nachbeobachtung abschlossen. Die kumulative Inzidenz von Wundinfektionen unterschied sich zwischen den vier Gruppen nicht signifikant (P = 0,781): 2,6 % (Ornidazol), 5,1 % (Metronidazol), 2,5 % (Tinidazol) und 7,5 % (Kontrolle).",
+   "praxis": "Die adjuvante Nitroimidazol-Prophylaxe senkte die Inzidenz von Wundinfektionen nicht signifikant. Aufgrund der breiten Konfidenzintervalle und der begrenzten statistischen Power können ein klinisch bedeutsamer Nutzen oder Schaden nicht ausgeschlossen werden. Die Befunde müssen in größeren, ausreichend powerten Studien bestätigt werden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42913857/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Safety and efficacy of adjunctive prophylactic nitroimidazoles in low-risk intraoral tumor resection: a randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm43199912",
    "typ": "studie",
    "status": "Meta-Analyse · BMC Cancer",
@@ -1464,6 +1685,45 @@
    "kurzTyp": "fazit"
   },
   {
+   "id": "pm43212475",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Med Imaging",
+   "datum": "2026-09",
+   "bereich": [
+    "kolo"
+   ],
+   "titel": "Künstliche Intelligenz zur Vorhersage der lymphovaskulären Invasion in der Bildgebung des kolorektalen Karzinoms: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Rahnama et al., BMC Med Imaging 2026 · PMID 43212475",
+   "kurz": "Es soll untersucht werden, wie gut KI-Modelle (Radiomics und Deep Learning) aus präoperativer Bildgebung (MRT, CT oder PET) eine lymphovaskuläre Invasion (LVI) beim kolorektalen Karzinom nicht-invasiv vorhersagen können. Eingeschlossen wurden Studien mit histopathologisch gesichertem Karzinom; die Fallzahl laut Abstract beträgt insgesamt 5.524 Patienten in 18 Studien. Die gepoolte Sensitivität betrug 0,77 (95%-KI: 0,70-0,82), die Spezifität 0,81 (95%-KI: 0,77-0,85). Die AUC der SROC-Kurve lag bei 0,84 (pAUC: 0,74). Bei einer Vortest-Wahrscheinlichkeit von 38% ergaben sich ein positiver prädiktiver Wert von 72% und ein negativer prädiktiver Wert von 85%. Die mittlere RQS-2.0-Bewertung lag bei 24,7 (44%), was methodische Einschränkungen der bisherigen Literatur zeigt.",
+   "praxis": "Die KI-basierte Bildanalyse zeigt laut den Autoren eine vielversprechende diagnostische Genauigkeit für die präoperative LVI-Vorhersage beim kolorektalen Karzinom und kann möglicherweise als ergänzendes Werkzeug zur Risikostratifizierung dienen. Vor einer breiteren klinischen Anwendung sind jedoch prospektive, multizentrische Validierungen in geografisch und ethnisch vielfältigen Populationen sowie standardisierte Bildgebungsprotokolle erforderlich. Alle eingeschlossenen Studien stammen aus China und sind retrospektiv, was die Übertragbarkeit der Ergebnisse einschränkt.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212475/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Artificial intelligence in predicting lymphovascular invasion in colorectal cancer imaging: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Ergebnisse legen nahe, dass KI-Modelle künftig eine ergänzende Rolle bei der präoperativen Risikostratifizierung spielen könnten, sofern prospektive, multizentrische Validierungen dies bestätigen."
+  },
+  {
+   "id": "pm43212474",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Gastroenterol",
+   "datum": "2026-09",
+   "bereich": [
+    "hpb",
+    "notfall"
+   ],
+   "titel": "Mehr Berechnung, begrenzter Nutzen: Systemischer Immun-Entzündungs-Index im Vergleich zu einfacheren, aus dem Blutbild abgeleiteten Indizes zur Vorhersage des Schweregrads der akuten Pankreatitis und der kurzfristigen Mortalität (systematische Übersichtsarbeit und Metaanalyse)",
+   "quelle": "Chooklin et al., BMC Gastroenterol 2026 · PMID 43212474",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212474/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "More calculation, limited gain: systemic immune-inflammation index versus simpler blood count-derived indices for predicting acute pancreatitis severity and short-term mortality (a systematic review and meta-analysis).",
+   "pruefung": 2
+  },
+  {
    "id": "pm42820904",
    "typ": "leitlinie",
    "status": "Leitlinie · Clin Gastroenterol Hepatol",
@@ -1509,13 +1769,17 @@
    "bereich": [
     "hpb"
    ],
-   "titel": "Association of Alcohol Consumption with Risk of Pancreatic Cancer: A Systematic Review and Dose-Response Meta‑Analysis of Prospective Cohort Studies.",
+   "titel": "Zusammenhang zwischen Alkoholkonsum und dem Risiko für Pankreaskarzinom: Systematische Übersichtsarbeit und Dosis-Wirkungs-Metaanalyse prospektiver Kohortenstudien",
    "quelle": "Li et al., Nutr Cancer 2027 · PMID 42801473",
-   "kurz": "",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass Alkoholkonsum das Pankreaskarzinomrisiko linear dosisabhängig zu erhöhen scheint. Die Risikoerhöhung bei leichtem Trinken war jedoch statistisch nicht signifikant.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42801473/",
-   "ki": false,
-   "quelleTyp": "pubmed"
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association of Alcohol Consumption with Risk of Pancreatic Cancer: A Systematic Review and Dose-Response Meta‑Analysis of Prospective Cohort Studies.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit bestätigt einen dosisabhängigen Zusammenhang zwischen Alkoholkonsum und Pankreaskarzinomrisiko, wobei für leichten Konsum die Datenlage laut Autoren nicht eindeutig ist.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42700536",
@@ -2160,6 +2424,26 @@
    "kurzTyp": "fazit"
   },
   {
+   "id": "pm42320007",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Orthop Trauma",
+   "datum": "2026-06",
+   "bereich": [
+    "periop"
+   ],
+   "titel": "Frühe definitive Stabilisierung und Risiko einer tiefen Operationswundinfektion nach ORIF bei Tibiakopffrakturen: Ein systematischer Review und eine Metaanalyse",
+   "quelle": "Le et al., J Orthop Trauma 2027 · PMID 42320007",
+   "kurz": "Fazit der Autoren: Eine frühe definitive Stabilisierung von Tibiakopffrakturen war mit einem geringeren gepoolten Risiko für tiefe SSI und Gesamtinfektionen verbunden, ohne dass Komplikationen zunahmen. Die Ergebnisse sollten jedoch vorsichtig interpretiert werden und belegen keine Kausalität.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42320007/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Early Definitive Fixation and Risk of Deep Surgical Site Infection After Tibial Plateau ORIF: A Systematic Review and Meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt die Tendenz, Tibiakopffrakturen möglichst früh (innerhalb von 72 Stunden) definitiv zu stabilisieren, wobei die Autoren die Einschränkungen zur Kausalität betonen.",
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm42341436",
    "typ": "studie",
    "status": "Meta-Analyse · Clinics (Sao Paulo)",
@@ -2234,6 +2518,48 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Clinicopathological and prognostic value of DLL4 expression in gastric cancer: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm41987689",
+   "typ": "studie",
+   "status": "Meta-Analyse · Ann R Coll Surg Engl",
+   "datum": "2026-04",
+   "bereich": [
+    "hernie",
+    "mic",
+    "periop"
+   ],
+   "titel": "Transabdominelles präperitoneales (TAPP) versus totales extraperitoneales (TEP) Verfahren bei Leistenhernien: systematische Übersicht und Metaanalyse",
+   "quelle": "Naim et al., Ann R Coll Surg Engl 2027 · PMID 41987689",
+   "kurz": "Verglichen werden die beiden minimalinvasiven laparoskopischen Verfahren TAPP und TEP zur Leistenhernienreparatur hinsichtlich perioperativer und postoperativer Ergebnisse. Eingeschlossen wurden randomisierte kontrollierte Studien und vergleichende Kohortenstudien mit insgesamt 986 erwachsenen Patienten (TAPP 533; TEP 453) aus sieben Studien. Operationszeit, frühe postoperative Schmerzen und Krankenhausaufenthalt unterschieden sich nicht signifikant. Wundinfektionen waren selten und vergleichbar. TAPP war mit signifikant weniger Seromen assoziiert, TEP hingegen mit signifikant seltenerem skrotalem Ödem.",
+   "praxis": "TAPP und TEP zeigen vergleichbare perioperative Ergebnisse mit unterschiedlichen Komplikationsprofilen, die eine individualisierte chirurgische Entscheidung unterstützen können. Beide Verfahren gelten als sicher und wirksam; die Wahl sollte sich nach Patientenfaktoren und der Erfahrung des Chirurgen richten.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41987689/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Transabdominal preperitoneal (TAPP) versus totally extraperitoneal (TEP) repair for inguinal hernia: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Wahl zwischen TAPP und TEP kann sich nach Patientenfaktoren und Chirurgenerfahrung richten, da beide Verfahren vergleichbar sicher und wirksam sind."
+  },
+  {
+   "id": "pm41942119",
+   "typ": "studie",
+   "status": "RCT · Korean J Anesthesiol",
+   "datum": "2026-04",
+   "bereich": [
+    "periop",
+    "mic"
+   ],
+   "titel": "Auswirkung der ERAS-Implementierung auf die Erholungsqualität nach robotisch-laparoskopischer gynäkologischer Chirurgie: eine randomisierte kontrollierte Studie",
+   "quelle": "Song et al., Korean J Anesthesiol 2026 · PMID 41942119",
+   "kurz": "Verglichen wurde die ERAS-Behandlung mit der konventionellen Versorgung bei robotischer gynäkologischer Chirurgie. Die Studie war eine randomisierte kontrollierte Studie mit Patientinnen im Alter von 20 bis 70 Jahren an einem einzelnen Zentrum in Südkorea; von 66 eingeschlossenen Patientinnen wurden 65 analysiert. Die Erholungsqualität (QoR-15-Score) war in der ERAS-Gruppe nach 24 Stunden (93 [71-117] vs. 124 [103-135], P < 0,001) und nach einer Woche (135 [131-142] vs. 142 [136-148], P = 0,002) signifikant besser. Komplikations- und Wiederaufnahmeraten waren zwischen den Gruppen vergleichbar.",
+   "praxis": "Die Autoren schließen, dass die ERAS-Implementierung in der robotischen gynäkologischen Chirurgie die Erholungsqualität verbessert und eine bessere Schmerzkontrolle als die konventionelle Versorgung ermöglicht, ohne die Patientensicherheit zu beeinträchtigen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41942119/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Impact of ERAS implementation on the quality of recovery following robotic laparoscopic gynecological surgery: a randomized controlled trial.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
@@ -2313,6 +2639,25 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Effects of Preoperative Immunonutrition on Postoperative Complications in Patients Undergoing Colorectal Cancer Resection: A Systematic Review and Meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm40976803",
+   "typ": "studie",
+   "status": "Meta-Analyse · Updates Surg",
+   "datum": "2025-09",
+   "bereich": [
+    "oeso"
+   ],
+   "titel": "Der Einfluss der Expression des Rezeptors für fortgeschrittene Glykationsendprodukte (RAGE) auf Auftreten, Entwicklung und Prognose des Magenkarzinoms",
+   "quelle": "Wang et al., Updates Surg 2026 · PMID 40976803",
+   "kurz": "Fazit der Autoren: Die RAGE-Expression ist beim Magenkarzinom erhöht und mit dem Risiko für Lymphknotenmetastasen und einer schlechteren Prognose verbunden. Die Autoren schlussfolgern, dass RAGE möglicherweise als potenzieller Biomarker für das Magenkarzinom dienen könnte.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/40976803/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The effect of receptor for advanced glycation end products (RAGE) expression on the occurrence, development, and prognosis of gastric cancer.",
    "pruefung": 2,
    "kurzTyp": "fazit"
   },
