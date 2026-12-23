@@ -1,48 +1,101 @@
 {
  "version": 1,
- "generated": "2026-12-22T10:33:12.185Z",
+ "generated": "2026-12-23T10:28:35.688Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-22T10:30:07.021Z",
+  "lauf": "2026-12-23T10:25:23.597Z",
   "ki": "Claude",
-  "versucht": 19,
-  "kurzOk": 17,
-  "irrelevant": 0,
-  "nachgeholt": 1,
+  "versucht": 21,
+  "kurzOk": 15,
+  "irrelevant": 2,
+  "nachgeholt": 0,
   "gruende": {
-   "zu lang": 6,
-   "Gegenprüfung: nicht belegt": 55,
-   "nichts eindeutig belegt – nur Titel": 2,
-   "Zahl nicht in der Quelle": 3,
-   "Gegenprüfung nicht möglich": 2,
-   "Einordnung verworfen": 1
+   "Gegenprüfung: nicht belegt": 81,
+   "nichts eindeutig belegt – nur Titel": 4,
+   "Zahl nicht in der Quelle": 7,
+   "Einordnung verworfen": 4,
+   "zu lang": 11,
+   "Empfehlung, die nicht in der Quelle steht": 3
   },
   "beispiele": [
    {
-    "pmid": "42767841",
+    "pmid": "43224286",
     "nichtBelegt": [
-     "Die Arbeit untersucht, wie häufig eine prophylaktische totale Gastrektomie (PTG) bei Personen mit einer keimbahnbedingten CDH1-Pathogenvariante durchgeführt wurde und wie sich dies über die Zeit entwickelt hat.",
-     "Im postoperativen PTG-Präparat wurde ein fortgeschrittenes diffuses Magenkarzinom (>pT1a) bei 1,1 % und ein Befund ≤pT1a bei 79 % nachgewiesen.",
-     "Der gepoolte Anteil der PTG sank von 83,2 % (2001-2010) über 71,0 % (2011-2020) auf 67,5 % (2021-2025), wobei der Trend statistisch nicht signifikant war (p=0,12)."
+     "Die Studie vergleicht Dexmedetomidin und Remifentanil bei Patienten mit morbider Adipositas, die eine laparoskopische Sleeve-Gastrektomie erhalten; dabei wird eine Dosierung nach idealem Körpergewicht (IBW) verwendet.",
+     "Es handelt sich um eine explorative, doppelblinde randomisierte kontrollierte Studie; die Fallzahl wird im Abstract nicht angegeben.",
+     "Beide Substanzen sorgten für akzeptable perioperative Bedingungen."
     ]
    },
    {
-    "pmid": "43212474",
+    "pmid": "43224450",
     "nichtBelegt": [
-     "Die Autoren werteten eine systematische Literaturrecherche mit Metaanalyse aus, eingeschlossen wurden 25 Studien mit 12.850 Teilnehmenden. (Zahl nicht in der Quelle: 25)",
-     "Die gepoolte Mortalitäts-AUC betrug 0,796 bei großer Unsicherheit zwischen den Studien, die Vergleiche zur Mortalität waren spärlich.",
-     "Die Trennschärfe des SII hing von der Schweregrad-Definition ab und war heterogen."
+     "Der klinische Nutzen muss jedoch noch in multizentrischen, prospektiven Kohorten überprüft werden. (Empfehlung, die nicht in der Quelle steht)"
+    ]
+   },
+   {
+    "pmid": "42811178",
+    "nichtBelegt": [
+     "Die Studie untersucht, ob die robotische oder die laparoskopische Technik bei anatomischen Leberresektionen zu weniger schweren postoperativen Komplikationen führt.",
+     "Die Operationszeit war mit der robotischen Technik länger (Median 252 vs.",
+     "Bei Konversion, Blutverlust, Krankenhausaufenthalt, funktioneller Erholung, Resektionsrand, Mortalität und patientenberichteten Outcomes zeigten sich keine eindeutigen Gruppenunterschiede."
+    ]
+   },
+   {
+    "pmid": "43226878",
+    "nichtBelegt": [
+     "Die neurohormonellen Anpassungen, besonders bei oraler Glukosebelastung, bleiben bis 8 Jahre nach dem Eingriff erhalten; ihre Rolle für die langfristige metabolische Regulation nach einem Magenbypass muss jedoch noch weiter untersucht werden. (Empfehlung, die nicht in der Quelle steht)",
+     "Die HbA1c-Werte kehrten zum Ausgangswert zurück, die akute Insulinantwort auf Arginin blieb stabil; die meisten klinischen und metabolischen Variablen zeigten einen U-förmigen Verlauf.",
+     "Acht Jahre nach einem Roux-en-Y-Magenbypass trat bei den meisten Teilnehmern ein Diabetesrezidiv auf, obwohl die argininstimulierte Insulinantwort unverändert war und nur eine moderate Gewichtszunahme vorlag, jedoch bei zunehmendem zentralem Fettanteil."
     ]
    }
   ],
-  "zweiterVersuch": 15,
-  "aenderungOk": 10,
-  "nurFazit": 6
+  "zweiterVersuch": 16,
+  "nurFazit": 8,
+  "aenderungOk": 10
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43149490",
+   "typ": "studie",
+   "status": "RCT · ESMO Open",
+   "datum": "2026-12",
+   "bereich": [
+    "kolo"
+   ],
+   "titel": "Vergleichende Wirksamkeit von Panitumumab versus Bevacizumab in der Erstlinientherapie bei RAS-Wildtyp-Kolorektalkarzinom mit metastasierter Erkrankung, mit oder ohne HER2-Amplifikation: Erkenntnisse aus der Biomarker-Analyse der Phase-III-Studie PARADIGM",
+   "quelle": "Oki et al., ESMO Open 2026 · PMID 43149490",
+   "kurz": "Untersucht wurde, ob eine HER2-Amplifikation das Gesamtüberleben bei Patienten mit RAS-Wildtyp-Kolorektalkarzinom unter Erstlinientherapie mit Panitumumab oder Bevacizumab beeinflusst, und ob sich die HER2-Amplifikation zusätzlich zu bestehenden Biomarkern für die Patientenauswahl eignet. Die Analyse umfasste 733 Patienten. 32 Patienten (4 %) waren HER2-amplifikationspositiv. Das Gesamtüberleben war bei HER2-Amplifikation unabhängig von der Behandlung kürzer als ohne HER2-Amplifikation (24,6 versus 34,1 Monate, HR 1,50, 95 %-KI 1,03-2,19).",
+   "praxis": "Die HER2-Amplifikation ist laut den Autoren ein negativer prognostischer Faktor beim metastasierten Kolorektalkarzinom, ihr prädiktiver Wert für den Nutzen von Panitumumab in der Erstlinientherapie bleibt jedoch unsicher. Die Hinzunahme der HER2-Amplifikation zum bestehenden Selektionspanel veränderte die Patientenauswahl laut Abstract nicht, was darauf hindeutet, dass das Vier-Marker-Schema die Patientenpopulation des aktuellen Drei-Marker-Schemas erhalten kann.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149490/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative efficacy of first-line panitumumab versus bevacizumab in RAS wild-type metastatic colorectal cancer with or without HER2 amplification: insights from the phase III PARADIGM trial biomarker analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit spricht dafür, dass die HER2-Amplifikation als negativer Prognosefaktor gilt, ihr Nutzen als Prädiktor für die Panitumumab-Therapie ist aber noch unklar; eine Änderung der bisherigen Patientenauswahl wird aus dem Abstract nicht sicher abgeleitet."
+  },
+  {
+   "id": "pm43226878",
+   "typ": "studie",
+   "status": "RCT · Endocrine",
+   "datum": "2026-12",
+   "bereich": [
+    "adipo",
+    "endokrin"
+   ],
+   "titel": "Langzeitfolgen eines Magenbypasses auf die Energie- und Glukosehomöostase sowie damit verbundene hormonelle Signalwege: eine Pilotstudie aus einer 8-jährigen Beobachtungsnachbeobachtung des chirurgischen Arms einer RCT",
+   "quelle": "Fanni et al., Endocrine 2026 · PMID 43226878",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43226878/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Long-term effects of gastric bypass on energy and glucose homeostasis and related hormonal pathways: a pilot study from an 8-year observational follow-up of the surgical arm of an RCT.",
+   "pruefung": 2
+  },
   {
    "id": "pm43222495",
    "typ": "studie",
@@ -676,6 +729,48 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "The role of various probiotics during colorectal cancer treatment: a systematic review and network meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43009616",
+   "typ": "studie",
+   "status": "Meta-Analyse · Surg Endosc",
+   "datum": "2026-11",
+   "bereich": [
+    "oeso",
+    "adipo",
+    "mic"
+   ],
+   "titel": "Nahtverstärkung versus keine Verstärkung bei der laparoskopischen Schlauchmagenresektion: Was zeigen randomisierte Studien? Eine Metaanalyse und sequentielle Studienanalyse.",
+   "quelle": "Brucchi et al., Surg Endosc 2026 · PMID 43009616",
+   "kurz": "Fazit der Autoren: Die Nahtverstärkung reduziert wahrscheinlich die postoperative Blutung, verlängert dafür aber die Operation. Ihr Effekt auf die Klammernaht-Leckage ist sehr unsicher und stützt sich auf kleine Studien mit hohem Verzerrungsrisiko. Es werden ausreichend große, zeitgemäße Studien benötigt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43009616/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Suture reinforcement versus no reinforcement in laparoscopic sleeve gastrectomy: what do randomized trials show? A meta-analysis and trial sequential analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt keine Nahtverstärkung zur Leckage-Prophylaxe; der Nutzen bei Blutungen geht mit einer längeren Operationszeit einher.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43055940",
+   "typ": "studie",
+   "status": "Meta-Analyse · Surg Endosc",
+   "datum": "2026-11",
+   "bereich": [
+    "notfall",
+    "hpb"
+   ],
+   "titel": "Systematische Übersichtsarbeit, Metaanalyse und GRADE-Bewertung der Evidenz zur chirurgischen versus konservativen Behandlung der akuten Cholezystitis: ein EAES-Projekt unter Beteiligung von ESAIC und ESR",
+   "quelle": "Tzanis et al., Surg Endosc 2026 · PMID 43055940",
+   "kurz": "Fazit der Autoren: Die Autoren bezeichnen ihre Arbeit als umfassende, aktualisierte systematische Übersichtsarbeit und Metaanalyse, die den Unterschied in für Patientinnen und Patienten wichtigen Ergebnissen zwischen den Behandlungsoptionen bei Grad-I-III-Cholezystitis darstellt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43055940/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A systematic review, meta-analysis and GRADE assessment of the evidence on surgical versus conservative management of acute cholecystitis: an EAES project with ESAIC and ESR participation.",
    "pruefung": 2,
    "kurzTyp": "fazit"
   },
@@ -1393,6 +1488,44 @@
    "kurzTyp": "fazit"
   },
   {
+   "id": "pm43224286",
+   "typ": "studie",
+   "status": "RCT · BMC Surg",
+   "datum": "2026-10",
+   "bereich": [
+    "adipo",
+    "periop",
+    "mic"
+   ],
+   "titel": "Vergleich von Dexmedetomidin und Remifentanil zur postoperativen Erholung und Schmerzkontrolle bei laparoskopischer Sleeve-Gastrektomie: eine doppelblinde randomisierte kontrollierte Studie.",
+   "quelle": "Karimian et al., BMC Surg 2026 · PMID 43224286",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43224286/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparison of dexmedetomidine and remifentanil for postoperative recovery and pain control in laparoscopic sleeve gastrectomy: a double-blind randomized controlled trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43224450",
+   "typ": "studie",
+   "status": "Meta-Analyse · World J Surg Oncol",
+   "datum": "2026-10",
+   "bereich": [
+    "hpb"
+   ],
+   "titel": "Entwicklung und Validierung eines Scoring-Systems für das Frührezidivrisiko bei Patienten mit Pankreaskarzinom nach radikaler Resektion auf Basis einer systematischen Übersichtsarbeit und Metaanalyse",
+   "quelle": "Bian et al., World J Surg Oncol 2026 · PMID 43224450",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43224450/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Development and validation of a scoring system for early recurrence risk in patients with pancreatic cancer after radical resection based on systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
    "id": "pm42900776",
    "typ": "studie",
    "status": "RCT · Diabetes Care",
@@ -1683,6 +1816,232 @@
    "originaltitel": "Subtotal Colectomy vs Total Colectomy for Slow-Transit Constipation: 1-Year Outcomes of the STOPS Randomized Clinical Trial.",
    "pruefung": 2,
    "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42778840",
+   "typ": "studie",
+   "status": "Meta-Analyse · Ann Surg Oncol",
+   "datum": "2026-09",
+   "bereich": [
+    "oeso",
+    "periop"
+   ],
+   "titel": "Neoadjuvante Chemoimmuntherapie versus Radiochemotherapie bei resektablem, lokal fortgeschrittenem Plattenepithelkarzinom des Ösophagus: Systematische Übersichtsarbeit und Metaanalyse rekonstruierter individueller Patientendaten",
+   "quelle": "Xu et al., Ann Surg Oncol 2027 · PMID 42778840",
+   "kurz": "Verglichen werden neoadjuvante Chemoimmuntherapie (NCIT) und neoadjuvante Radiochemotherapie (NCRT) vor der Operation bei resektablem, lokal fortgeschrittenem Plattenepithelkarzinom des Ösophagus. Eingeschlossen wurden 34 prospektive Studien mit 1275 NCIT- und 1045 NCRT-Patienten. NCIT verbesserte das Gesamtüberleben (HR 0,63; 95%-KI 0,47-0,84) und das progressionsfreie Überleben (HR 0,69; 95%-KI 0,51-0,93) gegenüber NCRT. Die 3-Jahres-Gesamtüberlebensraten betrugen 74,7% (NCIT) versus 63,2% (NCRT). Pathologische Komplettremissionen (31% versus 39%) und größere pathologische Remissionen (55% versus 64%) waren unter NCIT niedriger; die Anastomoseninsuffizienz war unter NCIT geringer (7% versus 12%).",
+   "praxis": "Die Autoren schließen, dass NCIT im Vergleich zu NCRT bei resektablem, lokal fortgeschrittenem Ösophagus-Plattenepithelkarzinom ein überlegenes Überleben und ein handhabbares Sicherheitsprofil bietet. Sie halten langfristige randomisierte kontrollierte Studien für erforderlich.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42778840/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Neoadjuvant Chemoimmunotherapy versus Chemoradiotherapy in Resectable Locally Advanced Esophageal Squamous Cell Carcinoma: A Systematic Review and Reconstructed Individual Patient Data Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Laut dieser Metaanalyse spricht die Datenlage für NCIT als Alternative zur NCRT, die Bestätigung durch langfristige randomisierte Studien steht jedoch noch aus."
+  },
+  {
+   "id": "pm42693202",
+   "typ": "studie",
+   "status": "RCT · Surg Endosc",
+   "datum": "2026-09",
+   "bereich": [
+    "oeso",
+    "mic"
+   ],
+   "titel": "Single-Port-Laparoskopie versus Multiport-Laparoskopie kombiniert mit Thorakoskopie für die McKeown-Ösophagektomie: eine randomisierte kontrollierte Studie",
+   "quelle": "Liu et al., Surg Endosc 2026 · PMID 42693202",
+   "kurz": "Fazit der Autoren: Verglichen mit dem Multiport-Vorgehen reduziert die Single-Port-Laparoskopie den Blutverlust, verkürzt die Operationszeit und lindert postoperative Schmerzen, ohne die onkologische Wirksamkeit oder Sicherheit zu beeinträchtigen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42693202/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Single-port laparoscopic versus multiple-port laparoscopic combined with thoracoscopic for McKeown esophagectomy: a randomized clinical trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42791407",
+   "typ": "studie",
+   "status": "RCT · Surg Endosc",
+   "datum": "2026-09",
+   "bereich": [
+    "kolo",
+    "hernie",
+    "prokto",
+    "mic"
+   ],
+   "titel": "Hernien an der Stoma-Stelle nach gesicherten versus ungesicherten Composite-Techniken bei Loop-Ileostomie an der Präparat-Extraktionsstelle nach laparoskopischer tiefer anteriorer Resektion: die UNSEAL-Studie (randomisierte kontrollierte Studie)",
+   "quelle": "Mao et al., Surg Endosc 2026 · PMID 42791407",
+   "kurz": "Fazit der Autoren: Die ungesicherte Composite-Technik war mit einem niedrigeren Risiko für parastomale Hernien und einer kürzeren Stoma-Anlagezeit verbunden, ohne erkennbare Unterschiede bei anderen Outcomes. Da die Intervention aus mehreren technischen Komponenten bestand, konnte der unabhängige Effekt jeder einzelnen Komponente nicht bestimmt werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42791407/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Parastomal hernia outcomes after sutured versus unsutured composite techniques for specimen-extraction-site loop ileostomy following laparoscopic low anterior resection: the UNSEAL randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42745051",
+   "typ": "studie",
+   "status": "RCT · Surg Endosc",
+   "datum": "2026-09",
+   "bereich": [
+    "kolo",
+    "mic",
+    "periop"
+   ],
+   "titel": "Der Anwendungswert des linearen motorisierten Klammernahtgeräts da Vinci SureForm bei der robotischen schließmuskelerhaltenden Operation des Rektumkarzinoms: eine prospektive randomisierte klinische Studie",
+   "quelle": "Ye et al., Surg Endosc 2026 · PMID 42745051",
+   "kurz": "Untersucht wurde, ob der lineare Klammernahtapparat da Vinci SureForm im Vergleich zu konventionellen laparoskopischen Klammernahtgeräten die Anastomoseninsuffizienz bei der robotischen schließmuskelerhaltenden Rektumresektion senkt. Es handelt sich um eine prospektive, randomisierte Studie an einem Zentrum mit 276 Patienten, primärer Endpunkt war die 30-Tage-Inzidenz der Anastomoseninsuffizienz. Die Anastomoseninsuffizienz trat in der Interventionsgruppe seltener auf als in der Kontrollgruppe (6,67 vs. 14,07 %, P=0,046). Die Interventionsgruppe benötigte weniger Klammernahtkartuschen (1,95±0,67 vs. 2,32±0,85, P<0,001). Als unabhängige Risikofaktoren für eine Anastomoseninsuffizienz wurden mehr als zwei Kartuschen, die Tumorlokalisation und eine Anastomosenblutung identifiziert.",
+   "praxis": "Die Autoren schlussfolgern, dass der lineare motorisierte Klammernahtapparat da Vinci SureForm ein günstiges Sicherheitsprofil zeigt, mit einer möglicherweise niedrigeren Rate an Anastomoseninsuffizienzen und einem geringeren Kartuschenbedarf als konventionelle Klammernahtgeräte bei der robotischen schließmuskelerhaltenden Rektumkarzinomchirurgie.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42745051/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The application value of Da Vinci linear powered stapler SureForm in robotic sphincter-preserving surgery for rectal cancer: a prospective randomized clinical trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42813434",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Hepatobiliary Pancreat Sci",
+   "datum": "2026-09",
+   "bereich": [
+    "hpb"
+   ],
+   "titel": "Lebertransplantation versus Resektion beim hepatozellulären Karzinom mit einzelnem Knoten: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Rosa-Sánchez et al., J Hepatobiliary Pancreat Sci 2026 · PMID 42813434",
+   "kurz": "Verglichen werden die langfristigen Ergebnisse von Lebertransplantation und Leberresektion bei Patienten mit einzelnem Knoten eines hepatozellulären Karzinoms. Es handelt sich um eine systematische Übersichtsarbeit und Metaanalyse mit acht eingeschlossenen Studien und 5094 Patienten. Die Lebertransplantation war mit einem besseren Gesamtüberleben nach 3, 5 und 10 Jahren verbunden, das 1-Jahres-Überleben war ähnlich. Das krankheitsfreie Überleben war in der Transplantationsgruppe zu allen Zeitpunkten besser, mit zunehmendem Vorteil über die Zeit.",
+   "praxis": "Die Lebertransplantation war bei Patienten mit einzelnem Knoten eines hepatozellulären Karzinoms mit einem besseren langfristigen Gesamt- und krankheitsfreien Überleben verbunden als die Leberresektion. Die Konsistenz der Befunde, insbesondere beim krankheitsfreien Überleben, deutet auf einen möglichen onkologischen Nutzen bei geeignet ausgewählten Patienten hin. Das observationelle Design und erhebliche Unterschiede in den Ausgangsbedingungen schränken die kausale Interpretation jedoch ein und machen weitere vergleichende Forschung erforderlich.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42813434/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Liver Transplantation Versus Resection for Single-Nodule Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Befunde deuten auf einen möglichen onkologischen Nutzen der Lebertransplantation bei geeignet ausgewählten Patienten mit einzelnem Knoten hin, wobei die observationelle Datenlage eine kausale Interpretation einschränkt."
+  },
+  {
+   "id": "pm42811178",
+   "typ": "studie",
+   "status": "RCT · Surg Endosc",
+   "datum": "2026-09",
+   "bereich": [
+    "hpb",
+    "mic"
+   ],
+   "titel": "Robotische versus laparoskopische anatomische Hepatektomie: eine Post-hoc-Analyse der randomisierten kontrollierten Studie ROC'N'ROLL",
+   "quelle": "Birgin et al., Surg Endosc 2026 · PMID 42811178",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42811178/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Robotic versus laparoscopic anatomical hepatectomy: a post hoc analysis of the ROC'N'ROLL randomized controlled trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42693204",
+   "typ": "studie",
+   "status": "Meta-Analyse · Surg Endosc",
+   "datum": "2026-09",
+   "bereich": [
+    "hernie",
+    "mic"
+   ],
+   "titel": "Laparoskopische total extraperitoneale (TEP) versus transabdominelle präperitoneale (TAPP) Techniken bei der beidseitigen Leistenhernienversorgung: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Tzeng et al., Surg Endosc 2026 · PMID 42693204",
+   "kurz": "Fazit der Autoren: TAPP ist im Vergleich zu TEP mit einem geringeren Rezidivrisiko und einer früheren Erholung verbunden. Weitere große, qualitativ hochwertige Studien sind nötig, um diese Befunde zu bestätigen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42693204/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Laparoscopic totally extraperitoneal (TEP) versus transabdominal preperitoneal (TAPP) techniques in bilateral inguinal hernia repair: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42963218",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Surg Obes Relat Dis",
+   "datum": "2026-09",
+   "bereich": [
+    "adipo"
+   ],
+   "titel": "Bewertung des Operationsvolumens der American Society of Metabolic and Bariatric Surgery 2022–2024",
+   "quelle": "Northup et al., Surg Obes Relat Dis 2027 · PMID 42963218",
+   "kurz": "Die Arbeit soll die Zahl der metabolischen und bariatrischen Operationen (MBS) in den USA von 2022 bis 2024 möglichst genau schätzen, vor dem Hintergrund neuer adipositasmodifizierender Medikamente. Ausgewertet wurden Daten des MBSAQIP-Registers und staatlicher Register, unter anderem Fallzahlen stationärer und ambulanter Eingriffe. 2024 führten 976 MBSAQIP-Programme 176.317 MBS-Fälle durch; die geschätzte Gesamtzahl in den USA liegt bei 200.667 Fällen. Bei Zentren mit kontinuierlicher Teilnahme von 2022 bis 2024 (n = 883) sank das Volumen um 24,8 % (6,2 % von 2022 auf 2023 und 19,9 % von 2023 auf 2024). 36 Staaten verzeichneten einen Rückgang von mehr als 15 %, Staaten mit den höchsten Adipositasraten einen Rückgang von mehr als 30 %.",
+   "praxis": "Die Autoren schließen, dass das MBS-Volumen in den USA 2024 gegenüber 2022 um fast 25 % gesunken ist, wobei 72 % der Staaten einen Rückgang von mehr als 15 % verzeichneten. Staaten mit den höchsten Adipositasraten zeigten den stärksten Rückgang, weshalb die Autoren eine Priorisierung der Advocacy für bariatrische Chirurgie für nötig halten.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42963218/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The American Society of Metabolic and Bariatric Surgery 2022-2024 procedural volume assessment.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit bestätigt einen deutlichen Rückgang der MBS-Fallzahlen in den USA seit 2022, der laut Autoren mit der Einführung neuer Adipositas-Medikamente zusammenhängen könnte; ob und wie dies die Praxis in anderen Ländern beeinflusst, lässt das Abstract offen."
+  },
+  {
+   "id": "pm42907283",
+   "typ": "studie",
+   "status": "Meta-Analyse · Surg Obes Relat Dis",
+   "datum": "2026-09",
+   "bereich": [
+    "adipo",
+    "periop"
+   ],
+   "titel": "Präoperative Schulungsinterventionen in der bariatrischen Chirurgie: ein systematischer Review und eine Metaanalyse",
+   "quelle": "Ghizzardi et al., Surg Obes Relat Dis 2027 · PMID 42907283",
+   "kurz": "Fazit der Autoren: Da solche Interventionen bereits in vielen modernen bariatrischen Programmen verankert sind, liegt die Priorität laut den Autoren nicht in der breiten Einführung, sondern in der Standardisierung der Interventionsinhalte, der Identifikation der Komponenten, die einen klinisch relevanten Nutzen bewirken, und in der Evaluation langfristiger Ergebnisse.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42907283/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Preoperative educational interventions in bariatric surgery: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit bestätigt, dass präoperative Schulungen in bariatrischen Programmen bereits verbreitet sind; laut den Autoren sollten sie vor allem standardisiert und auf ihre wirksamen Bestandteile sowie langfristige Effekte hin geprüft werden.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42735828",
+   "typ": "studie",
+   "status": "RCT · Am J Obstet Gynecol",
+   "datum": "2026-09",
+   "bereich": [
+    "periop",
+    "prokto"
+   ],
+   "titel": "Risikofaktoren für Wundkomplikationen nach Dammrissen zweiten Grades oder Episiotomie – eine Sekundäranalyse der REPAIR-Studie",
+   "quelle": "Perslev et al., Am J Obstet Gynecol 2027 · PMID 42735828",
+   "kurz": "Fazit der Autoren: In dieser explorativen Analyse waren eine verlängerte aktive Austreibungsphase und ein tiefer Riss mit einem erhöhten Risiko für Wundkomplikationen verbunden. Die ärztliche Nahtbeteiligung war ebenfalls assoziiert, wobei dies auch durch Restconfounding durch die Komplexität des Risses erklärt sein könnte. Prophylaktische Antibiotika erwiesen sich als schützend. Diese Befunde könnten eine gezielte Nachsorge bei Frauen mit hohem Risiko unterstützen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42735828/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Risk factors for wound complications after second-degree tears or episiotomy - a secondary analysis of the REPAIR study.",
+   "pruefung": 2,
+   "aenderung": "Die Befunde könnten eine gezielte postpartale Nachsorge bei Frauen mit verlängerter Austreibungsphase oder tiefem Riss unterstützen; ob die prophylaktische Antibiotikagabe daraus Konsequenzen hat, lassen die Autoren offen.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42728437",
+   "typ": "studie",
+   "status": "Meta-Analyse · Surg Endosc",
+   "datum": "2026-09",
+   "bereich": [
+    "kolo",
+    "periop"
+   ],
+   "titel": "Vorübergehende Unterbrechung versus Fortführung von Clopidogrel bei Patienten mit Koloskopie und Polypektomie: systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Valões et al., Surg Endosc 2026 · PMID 42728437",
+   "kurz": "Es wurde verglichen, ob eine vorübergehende Unterbrechung oder die Fortführung von Clopidogrel vor einer Polypektomie bei der Koloskopie sicherer ist, mit Blick auf Nachblutungen und kardioembolische Ereignisse. Die Autoren werteten randomisierte kontrollierte Studien und Beobachtungsstudien aus; eingeschlossen wurden 5 Studien mit 536 Patienten. Eine vorübergehende Unterbrechung von Clopidogrel senkte das Risiko einer sofortigen postpolypektomischen Blutung im Vergleich zur Fortführung signifikant (RR 0,44; 95%-KI 0,20-0,96). Bei verzögerten Blutungen (major: RR 0,30; 95%-KI 0,04-2,22; minor: RR 1,45; 95%-KI 0,25-8,42) und kardioembolischen Ereignissen (RR 1,24; 95%-KI 0,34-4,53) zeigten sich keine signifikanten Unterschiede.",
+   "praxis": "Die Autoren schließen, dass eine vorübergehende Unterbrechung von Clopidogrel vor Koloskopie mit Polypektomie kleiner Polypen, meist mittels Kalt-Snare-Technik, das Risiko sofortiger Blutungen senkte, ohne verzögerte Blutungen und kardioembolische Ereignisse signifikant zu erhöhen. Zur Bestätigung dieser Befunde und zur Festlegung eines optimalen perioperativen Managements seien jedoch weitere großangelegte randomisierte Studien nötig.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42728437/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Temporary interruption versus continuation of clopidogrel in patients undergoing colonoscopy with polypectomy: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit stützt, dass eine vorübergehende Unterbrechung von Clopidogrel vor der Polypektomie kleiner Polypen das Risiko sofortiger Blutungen senken kann, wobei die Autoren größere randomisierte Studien zur Bestätigung fordern."
   },
   {
    "id": "pm43212475",
@@ -2209,6 +2568,28 @@
    "pruefung": 2
   },
   {
+   "id": "pm42786010",
+   "typ": "studie",
+   "status": "Meta-Analyse · Surg Obes Relat Dis",
+   "datum": "2026-08",
+   "bereich": [
+    "oeso",
+    "adipo",
+    "mic"
+   ],
+   "titel": "Management der gastro-gastralen Fistel nach Roux-en-Y-Magenbypass: Systematische Übersichtsarbeit und Metaanalyse endoskopischer versus chirurgischer Ergebnisse",
+   "quelle": "Hassanesfahani et al., Surg Obes Relat Dis 2027 · PMID 42786010",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die endoskopische Behandlung ein sehr gutes Sicherheitsprofil, aber eine begrenzte langfristige Haltbarkeit hat, während die chirurgische Revision häufiger zu einem dauerhaften Fistelverschluss führt, dafür aber mit höherer perioperativer Morbidität verbunden ist. Wegen des observationellen Charakters der verfügbaren Evidenz sind diese Befunde vorsichtig zu interpretieren und nicht als Beleg für eine definitive Überlegenheit eines Verfahrens zu werten. Die Therapiewahl sollte sich daher an Fistelmerkmalen, Chronizität und dem Risikoprofil des Patienten orientieren; standardisierte Berichterstattung und prospektive Evaluation neuer endoskopischer und hybrider Techniken werden benötigt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42786010/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Management of gastro-gastric fistula after Roux-en-Y gastric bypass: a systematic review and meta-analysis of endoscopic versus surgical outcomes.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit bestätigt, dass die Therapiewahl bei gastro-gastraler Fistel nach Magenbypass individuell anhand von Fistelmerkmalen, Chronizität und Patientenrisiko erfolgen sollte, wobei die vorliegende observationelle Evidenz keine definitive Überlegenheit eines Verfahrens belegt.",
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm42667933",
    "typ": "studie",
    "status": "Meta-Analyse · Endoscopy",
@@ -2520,6 +2901,27 @@
    "originaltitel": "Clinicopathological and prognostic value of DLL4 expression in gastric cancer: A systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm41923383",
+   "typ": "studie",
+   "status": "Meta-Analyse · Aesthet Surg J",
+   "datum": "2026-04",
+   "bereich": [
+    "periop",
+    "mic"
+   ],
+   "titel": "Single- versus verlängerte Dosis-Antibiotikaprophylaxe bei Mammareduktionsplastik: Systematische Übersichtsarbeit und Meta-Analyse",
+   "quelle": "Mokhtar et al., Aesthet Surg J 2026 · PMID 41923383",
+   "kurz": "Es wird verglichen, ob eine einzelne präoperative Antibiotikagabe oder eine verlängerte postoperative Antibiotikagabe (≥24 Stunden) bei Mammareduktionsplastik besser vor Infektionen der Operationswunde und Wundkomplikationen schützt. Eingeschlossen wurden sechs Studien (3 RCTs, 3 Beobachtungsstudien) mit 5020 Patientinnen. Bei den Wundinfektionen (SSI) zeigte sich kein signifikanter Unterschied (OR = 0,66; 95%-KI [0,28; 1,60]; P = ,36). Auch bei Operationsdauer, Wunddehiszenz und verzögerter Wundheilung fanden sich keine signifikanten Unterschiede.",
+   "praxis": "Die Autoren schließen, dass die einzelne präoperative Antibiotikaprophylaxe bei der Verhinderung infektiöser und wundbezogener Komplikationen einer verlängerten postoperativen Gabe gleichwertig ist. Die Ergebnisse unterstützen Prinzipien des Antibiotic Stewardship und können zur Entwicklung standardisierter Prophylaxeprotokolle beitragen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41923383/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Single Versus Extended-Dose Antibiotic Prophylaxis Regimens in Reduction Mammaplasty: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit stützt, dass bei Mammareduktionsplastik eine einzelne präoperative Antibiotikagabe einer verlängerten postoperativen Gabe hinsichtlich Wundinfektionen und Wundkomplikationen gleichwertig erscheint, wobei die Autoren die Einschränkungen ihrer Datenbasis (wenige Studien, gemischtes Studiendesign) betonen."
   },
   {
    "id": "pm41987689",
