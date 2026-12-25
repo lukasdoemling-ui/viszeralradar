@@ -1,52 +1,25 @@
 {
  "version": 1,
- "generated": "2026-12-24T10:41:33.549Z",
+ "generated": "2026-12-25T10:48:50.016Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-24T10:39:53.863Z",
+  "lauf": "2026-12-25T10:48:30.649Z",
   "ki": "Claude",
-  "versucht": 13,
-  "kurzOk": 8,
-  "irrelevant": 2,
+  "versucht": 2,
+  "kurzOk": 2,
+  "irrelevant": 0,
   "nachgeholt": 0,
   "gruende": {
-   "Gegenprüfung: nicht belegt": 64,
-   "Zahl nicht in der Quelle": 2,
-   "nichts eindeutig belegt – nur Titel": 3,
-   "zu lang": 2,
-   "Empfehlung, die nicht in der Quelle steht": 1
+   "Zahl nicht in der Quelle": 1,
+   "Gegenprüfung: nicht belegt": 5,
+   "Einordnung verworfen": 1
   },
-  "beispiele": [
-   {
-    "pmid": "43038843",
-    "nichtBelegt": [
-     "Die Zusammenhänge zeigten sich in den Subgruppenanalysen über verschiedene Erfassungsinstrumente, Regionen und Operationsverfahren hinweg konsistent.",
-     "Gebrechlichkeit ist bei Patienten mit Pankreaschirurgie häufig und ist unabhängig mit einem deutlich erhöhten Risiko für Tod und schwere Morbidität verbunden.",
-     "Trotz erheblicher Heterogenität zwischen den Studien unterstreichen die Befunde den klinischen Wert der Gebrechlichkeitsbeurteilung zur präoperativen Risikostratifizierung."
-    ]
-   },
-   {
-    "pmid": "43110043",
-    "nichtBelegt": [
-     "Die Befunde sollen mit den Raten von AL und iSSI korreliert werden. (Empfehlung, die nicht in der Quelle steht)",
-     "Zur Fallzahl macht das Abstract keine Angaben.",
-     "Die Autoren schreiben, das Protokoll könne Hinweise liefern, wie Darmvorbereitungsprotokolle optimiert werden können, um Komplikationen zu reduzieren."
-    ]
-   },
-   {
-    "pmid": "43050999",
-    "nichtBelegt": [
-     "Es wurde untersucht, ob eine perioperative Ernährungssupplementierung das langfristige onkologische Überleben bei Patienten mit elektiver Resektion gastrointestinaler Malignome verbessert.",
-     "Das Rezidivrisiko betrug 36,7 % in der Placebogruppe und 57,7 % in der Interventionsgruppe (P = 0,116); die Mortalität lag bei 46,7 % bzw.",
-     "46,2 % (P = 0,969)."
-    ]
-   }
-  ],
-  "zweiterVersuch": 10,
-  "aenderungOk": 5,
-  "nurFazit": 3
+  "beispiele": [],
+  "zweiterVersuch": 2,
+  "nurFazit": 1,
+  "aenderungOk": 1
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
@@ -762,6 +735,25 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "The role of various probiotics during colorectal cancer treatment: a systematic review and network meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43237998",
+   "typ": "studie",
+   "status": "Meta-Analyse · Curr Oncol",
+   "datum": "2026-11",
+   "bereich": [
+    "oeso"
+   ],
+   "titel": "MR- und CT-Radiomics zur Vorhersage des Ansprechens auf neoadjuvante Therapie beim Ösophaguskarzinom: Systematische Übersicht und Metaanalyse",
+   "quelle": "Yen et al., Curr Oncol 2026 · PMID 43237998",
+   "kurz": "Fazit der Autoren: Die Autoren sehen in der explorativen Synthese eine Trennfähigkeit für das von den Studien definierte pathologische Ansprechen. Da Ergebnisdefinitionen und Bildgebungsansätze unterschiedlich waren, sind die Schätzwerte nicht als pCR-spezifische Genauigkeit zu interpretieren. Die Modelle sind nicht als alleinige Entscheidungshilfen für Therapie oder Operation etabliert; weitere große, prospektive und standardisierte Studien sind nötig.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43237998/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "MR and CT Radiomics in Predicting Response to Neoadjuvant Therapy in Esophageal Cancer: A Systematic Review and Meta-Analysis.",
    "pruefung": 2,
    "kurzTyp": "fazit"
   },
@@ -1578,6 +1570,28 @@
    "originaltitel": "Predicting Blood Flow in Reconstructed Intestines Based on Abdominal Aortic Calcification and Clinical Effects of Left Colic Artery Preservation in Colorectal Cancer Surgery: A Subanalysis of the HiSCO-09 Study.",
    "pruefung": 2,
    "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42862889",
+   "typ": "studie",
+   "status": "Meta-Analyse · Transplantation",
+   "datum": "2026-10",
+   "bereich": [
+    "hpb",
+    "adipo",
+    "periop"
+   ],
+   "titel": "Einfluss der Spenderadipositas auf die Ergebnisse bei der Lebendlebertransplantation: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Monakhov et al., Transplantation 2027 · PMID 42862889",
+   "kurz": "Es wird untersucht, wie sich ein Body-Mass-Index von ≥30 kg/m² bei Lebendlebenspendern im Vergleich zu <30 kg/m² auf Spender-, Empfänger- und Transplantatergebnisse auswirkt. Die Metaanalyse umfasst neun vergleichende Kohortenstudien mit 6652 Spendern. Adipositas war nicht mit Gesamtkomplikationen (RR 1,09; 95%-KI 0,89-1,34) oder schweren Komplikationen (RR 1,02; 95%-KI 0,62-1,67) assoziiert. Spender mit Adipositas hatten jedoch häufiger Wundkomplikationen (RR 2,05; 95%-KI 1,25-3,37) und Wiederaufnahmen ins Krankenhaus (RR 1,34; 95%-KI 1,07-1,69). Das 1-Jahres-Patientenüberleben und Transplantatüberleben der Empfänger sowie die biliären Komplikationen waren vergleichbar.",
+   "praxis": "Die Autoren schlussfolgern, dass Adipositas allein bei sorgfältig ausgewählten Kandidaten die Lebendlebenspende nicht ausschließen sollte. Die erhöhte Wundmorbidität und die Wiederaufnahmen sprechen laut den Autoren für verstärkte Prophylaxe und Nachsorge nach der Entlassung statt für einen Ausschluss der Spender.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42862889/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Impact of Donor Obesity on Outcomes in Living Donor Liver Transplantation: A Systematic Review and Meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit spricht dafür, dass Adipositas allein bei sorgfältig ausgewählten Spendern kein Grund für einen Ausschluss sein muss, wobei verstärkte Wundprophylaxe und poststationäre Nachsorge empfohlen werden."
   },
   {
    "id": "pm43235077",
